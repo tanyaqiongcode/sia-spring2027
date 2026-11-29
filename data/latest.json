@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:22:09.821086+00:00",
+  "updated": "2026-11-29T07:54:28.914026+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Dozens killed in government airstrikes in Myanmar",
+          "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
+          "date": "Sun, 29 Nov 2026 04:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3"
+        },
+        {
+          "title": "The Happy Pod: Why birdwatching is good for the brain",
+          "link": "http://www.bbc.co.uk/programmes/p0pq8mwm",
+          "date": "Sat, 28 Nov 2026 12:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8lhl.mp3"
+        },
         {
           "title": "US asks Mexicans to contact cartel tip line",
           "link": "http://www.bbc.co.uk/programmes/p0pqbs0c",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0ppwqrn",
           "date": "Wed, 25 Nov 2026 16:47:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppwplz.mp3"
-        },
-        {
-          "title": "Huawei has been found guilty of bank fraud in the US",
-          "link": "http://www.bbc.co.uk/programmes/p0pprc4x",
-          "date": "Wed, 25 Nov 2026 06:05:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppr6k6.mp3"
-        },
-        {
-          "title": "Is Jensen Huang's reinstatement good news for China?",
-          "link": "http://www.bbc.co.uk/programmes/p0ppp111",
-          "date": "Tue, 24 Nov 2026 16:47:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppnzlx.mp3"
         }
       ]
     },
