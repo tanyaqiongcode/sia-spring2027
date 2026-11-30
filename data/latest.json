@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:54:28.914026+00:00",
+  "updated": "2026-11-30T08:56:11.889905+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Spain's right-wing parties claim election victory",
+          "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
+          "date": "Mon, 30 Nov 2026 05:26:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3"
+        },
+        {
+          "title": "The Global Story: How to prove a genocide",
+          "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
+          "date": "Sun, 29 Nov 2026 20:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3"
+        },
         {
           "title": "Dozens killed in government airstrikes in Myanmar",
           "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pq2ymt",
           "date": "Thu, 26 Nov 2026 16:09:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq2tz0.mp3"
-        },
-        {
-          "title": "Trump approves Elon Musk's plan for data centres in space",
-          "link": "http://www.bbc.co.uk/programmes/p0ppz1kd",
-          "date": "Thu, 26 Nov 2026 05:34:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppz1cj.mp3"
-        },
-        {
-          "title": "US announces new tariffs on China and other countries",
-          "link": "http://www.bbc.co.uk/programmes/p0ppwqrn",
-          "date": "Wed, 25 Nov 2026 16:47:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppwplz.mp3"
         }
       ]
     },
@@ -174,51 +174,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "台湾选举决战双北",
-          "link": "https://www.ftchinese.com/story/aa353248-5644-41cc-b8d9-0a8eceb84e71",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "封测扩产遇专利考验 芯德上市12天遭前东家索偿",
+          "link": "https://www.ftchinese.com/story/cd92887c-2ac2-4734-bf14-d6e08c121b22",
+          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "加密货币热潮降温 云锋金融缩减虚拟资产投入",
-          "link": "https://www.ftchinese.com/story/42a09e1f-cf12-4cda-9117-1fbff2041506",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "一周世界舆论聚焦：高市支持ICC与美国301关税对华影响",
+          "link": "https://www.ftchinese.com/story/48c79d12-5d96-4e3b-b139-8e191f00f55e",
+          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "气候大会越来越难出成果，我们还需要它吗？专访绿色和平姚喆",
-          "link": "https://www.ftchinese.com/story/ee9b23a4-d261-41b3-bc1c-37a3fabf85e8",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "一场盛事的价值，如何衡量？",
+          "link": "https://www.ftchinese.com/story/979396b9-6569-4436-b3e0-14692d6ca7dd",
+          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "一杯红茶里的帝国棋局",
-          "link": "https://www.ftchinese.com/story/efcffd1f-40a1-4fe6-8885-307dedbbb6cc",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "黄仁勋不需要接班人",
+          "link": "https://www.ftchinese.com/story/31ce4643-a269-4b44-a6d3-b53463d3a0bc",
+          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从英国福利改革中，我重新学会读新闻",
-          "link": "https://www.ftchinese.com/story/ec09e59d-6596-4575-a35c-bc704dc582f3",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "全球AI资产的重定价时刻",
+          "link": "https://www.ftchinese.com/story/56cbcd8a-1f32-41d2-bfa4-6a78cf31e63a",
+          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "新北市长选战：蓝营强攻火药味越来越猛",
-          "link": "https://www.ftchinese.com/story/2418b4e6-97c4-4c09-84d7-e918284e5712",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "从自由贸易到管理型贸易（一）",
+          "link": "https://www.ftchinese.com/story/caa29d83-a469-4bea-804b-96a705faca4d",
+          "date": "Sat, 28 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "肖恩·斯库利：他为何如此重要？",
-          "link": "https://www.ftchinese.com/story/cae656ee-1f4e-4deb-82cd-4f716c52fdba",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "AI时代的新岗位“FDE”如何成为抢手人才？",
+          "link": "https://www.ftchinese.com/story/372932c0-0ea3-498b-be0c-28027c796ab7",
+          "date": "Sat, 28 Nov 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从“汇聚”到“迁徙”：回望“全球化”的古典时代",
-          "link": "https://www.ftchinese.com/story/0848cf5f-69fc-41a7-9e34-f91cb2de6fc6",
-          "date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "title": "AI投资、规模“正确”与美股 （下）",
+          "link": "https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd",
+          "date": "Sat, 28 Nov 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
