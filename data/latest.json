@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:35:30.954405+00:00",
+  "updated": "2026-12-02T21:58:50.422005+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,36 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US concerned Ukraine war threat is growing",
+          "link": "http://www.bbc.co.uk/programmes/p0pr215s",
+          "date": "Wed, 02 Dec 2026 14:35:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr1zyd.mp3"
+        },
+        {
+          "title": "British screen legend Michael Caine dies aged 93",
+          "link": "http://www.bbc.co.uk/programmes/p0pqyvr1",
+          "date": "Wed, 02 Dec 2026 05:29:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqyvdg.mp3"
+        },
+        {
+          "title": "North Korea leader on historic visit to China",
+          "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
+          "date": "Tue, 01 Dec 2026 16:53:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3"
+        },
+        {
+          "title": "US judge halts firing squad execution of army killer",
+          "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
+          "date": "Tue, 01 Dec 2026 05:25:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqqm0b.mp3"
+        },
+        {
+          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
+          "link": "http://www.bbc.co.uk/programmes/p0pqnv8k",
+          "date": "Mon, 30 Nov 2026 16:37:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqnsmg.mp3"
+        },
         {
           "title": "Spain's right-wing parties claim election victory",
           "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
@@ -24,45 +54,26 @@
           "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
           "date": "Sun, 29 Nov 2026 04:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3"
-        },
-        {
-          "title": "The Happy Pod: Why birdwatching is good for the brain",
-          "link": "http://www.bbc.co.uk/programmes/p0pq8mwm",
-          "date": "Sat, 28 Nov 2026 12:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8lhl.mp3"
-        },
-        {
-          "title": "US asks Mexicans to contact cartel tip line",
-          "link": "http://www.bbc.co.uk/programmes/p0pqbs0c",
-          "date": "Sat, 28 Nov 2026 04:16:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqbrz8.mp3"
-        },
-        {
-          "title": "Can Pedro Sanchez hold on to Spain?",
-          "link": "http://www.bbc.co.uk/programmes/p0pq8vbc",
-          "date": "Fri, 27 Nov 2026 16:13:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8rz2.mp3"
-        },
-        {
-          "title": "President Zelensky voices his frustration with the US",
-          "link": "http://www.bbc.co.uk/programmes/p0pq5lhm",
-          "date": "Fri, 27 Nov 2026 05:20:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq5lc7.mp3"
-        },
-        {
-          "title": "Net migration to UK at lowest level since 1997",
-          "link": "http://www.bbc.co.uk/programmes/p0pq2ymt",
-          "date": "Thu, 26 Nov 2026 16:09:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq2tz0.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3",
+          "date": "Wed, 02 Dec 2026 12:30:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3"
+        },
+        {
+          "title": "Will AI Kill This 100-Year-Old Film Technique? One Director Says It’s up to You",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5601858824.mp3",
+          "date": "Tue, 01 Dec 2026 16:59:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5601858824.mp3"
+        },
         {
           "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3",
@@ -98,18 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4210096965.mp3",
           "date": "Mon, 16 Nov 2026 12:21:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4210096965.mp3"
-        },
-        {
-          "title": "A Desk Drawer Discovery Sheds New Light on 'I Have a Dream' Speech",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4632923948.mp3",
-          "date": "Fri, 13 Nov 2026 15:37:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4632923948.mp3"
-        },
-        {
-          "title": "US Traffic Fatalities Reach Their Lowest Point in More Than a Decade",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8258533932.mp3",
-          "date": "Thu, 12 Nov 2026 14:10:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8258533932.mp3"
         }
       ]
     },
@@ -175,6 +174,36 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
+          "title": "中英教育合作回暖的机遇与限度",
+          "link": "https://www.ftchinese.com/story/be17d5da-3307-4f91-ba7a-9e7c241bb46f",
+          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "万物新生借“不止回收 严选二手”新战略保持强劲增长",
+          "link": "https://www.ftchinese.com/story/c05abbaa-6033-407c-a363-436397aa8a99",
+          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "特朗普稀土外交取得了哪些成效？",
+          "link": "https://www.ftchinese.com/story/8de3f889-2c14-4365-8a1a-0fd30857c5a2",
+          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "从营销自动化到品牌增长智能",
+          "link": "https://www.ftchinese.com/story/4b26fcc6-03cc-438d-b6fe-d053ed2a81af",
+          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "学渣班里考前十，有什么用？",
+          "link": "https://www.ftchinese.com/story/bec7cb88-6fe2-48c5-ba2d-03cb778e0320",
+          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "汇量科技AI红利消退，广告业务增长放缓",
           "link": "https://www.ftchinese.com/story/d0413b31-9f8c-458f-8663-63199bdedec1",
           "date": "Mon, 30 Nov 2026 16:00:00 GMT",
@@ -190,36 +219,6 @@
           "title": "德国婴儿潮一代退休对房产价格影响几何？",
           "link": "https://www.ftchinese.com/story/b28b0be0-89b7-43af-9862-a9df4114763b",
           "date": "Mon, 30 Nov 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "国产机器人加速走向全球：规模扩张背后的挑战与应对",
-          "link": "https://www.ftchinese.com/story/63f9545b-6294-4e7e-ad22-04d881dd47c2",
-          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "美国民主党赢得中期选举后ESG未来的政策走向",
-          "link": "https://www.ftchinese.com/story/ad81ab4f-d64f-44d7-8354-37a98b3a7523",
-          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "“低买高卖”为何是投资的伪策略？",
-          "link": "https://www.ftchinese.com/story/d99255b6-569c-4c2e-972b-ff507a6b0533",
-          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "英国学校开始“收手机”：管得了孩子，管不住算法",
-          "link": "https://www.ftchinese.com/story/a1d1a792-ebc3-4b40-9e96-efc4b1d36168",
-          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中国电影市场不妨更进一步",
-          "link": "https://www.ftchinese.com/story/0b8be27f-0fe4-4ed6-b062-bdc707b06dcf",
-          "date": "Sun, 29 Nov 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
