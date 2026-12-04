@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-02T21:58:50.422005+00:00",
-  "partial": true,
+  "updated": "2026-12-04T01:25:54.796320+00:00",
+  "partial": false,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "This year's El Niño weather pattern strongest ever",
+          "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
+          "date": "Thu, 03 Dec 2026 16:32:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr9461.mp3"
+        },
+        {
+          "title": "Execution of US Army mass shooter set to proceed",
+          "link": "http://www.bbc.co.uk/programmes/p0pr5k7w",
+          "date": "Thu, 03 Dec 2026 05:37:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr5jzp.mp3"
+        },
         {
           "title": "US concerned Ukraine war threat is growing",
           "link": "http://www.bbc.co.uk/programmes/p0pr215s",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
           "date": "Mon, 30 Nov 2026 05:26:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3"
-        },
-        {
-          "title": "The Global Story: How to prove a genocide",
-          "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
-          "date": "Sun, 29 Nov 2026 20:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3"
-        },
-        {
-          "title": "Dozens killed in government airstrikes in Myanmar",
-          "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
-          "date": "Sun, 29 Nov 2026 04:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3"
         }
       ]
     },
@@ -62,6 +62,12 @@
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3",
+          "date": "Thu, 03 Dec 2026 17:00:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3"
+        },
         {
           "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3",
@@ -103,12 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3321612276.mp3",
           "date": "Tue, 17 Nov 2026 12:56:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3321612276.mp3"
-        },
-        {
-          "title": "A Rare Nationwide Ground Stop Brings All US Air Traffic to a Standstill",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4210096965.mp3",
-          "date": "Mon, 16 Nov 2026 12:21:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4210096965.mp3"
         }
       ]
     },
@@ -118,7 +118,37 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
         {
-          "title": "Taking Stock: Trump brings back tariffs and tech bosses",
+          "title": "Jensen Huang in the Senate and remembering Warren Buffett",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gbb",
+          "date": "Thu, 03 Dec 2026 19:50:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prc0x1.mp3"
+        },
+        {
+          "title": "What did Warren Buffett do for investing?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gmc",
+          "date": "Wed, 02 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr4c76.mp3"
+        },
+        {
+          "title": "Founders: Building WorldRemit after leaving Somaliland",
+          "link": "http://www.bbc.co.uk/programmes/w3ct98sz",
+          "date": "Tue, 01 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvtt1.mp3"
+        },
+        {
+          "title": "Follow the Money: The jumper you bought and sent back",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8grw",
+          "date": "Mon, 30 Nov 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqmk5s.mp3"
+        },
+        {
+          "title": "How vulnerable is critical infrastructure?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8ggv",
+          "date": "Sun, 29 Nov 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7zmc.mp3"
+        },
+        {
+          "title": "Taking stock: Trump brings back tariffs and tech bosses",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gb9",
           "date": "Thu, 26 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq38zb.mp3"
@@ -134,39 +164,8 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct98sy",
           "date": "Tue, 24 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pppbbh.mp3"
-        },
-        {
-          "title": "Follow the Money: Where did Trump's tariff refunds go?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8grv",
-          "date": "Mon, 23 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppgczr.mp3"
-        },
-        {
-          "title": "Can Chile turn methane into money?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8ggt",
-          "date": "Sun, 22 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppf6j7.mp3"
-        },
-        {
-          "title": "Recommending... Inheritance: Fiat",
-          "link": "http://www.bbc.co.uk/programmes/p0pn7sxd",
-          "date": "Sun, 22 Nov 2026 00:01:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn7s86.mp3"
-        },
-        {
-          "title": "Power Players: Licence to Bill - James Bond, Robert Pattinson & Amazon Money",
-          "link": "http://www.bbc.co.uk/programmes/p0pp576b",
-          "date": "Fri, 20 Nov 2026 20:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pp56dw.mp3"
-        },
-        {
-          "title": "Taking stock: Nvidia, Anthropic’s IPO and the launch of GTA",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gb8",
-          "date": "Thu, 19 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pnwmpx.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "ft-bilingual",
@@ -174,51 +173,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "中英教育合作回暖的机遇与限度",
-          "link": "https://www.ftchinese.com/story/be17d5da-3307-4f91-ba7a-9e7c241bb46f",
-          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "title": "回望理查德·达德：“艺术家可能成为幻觉最大的受害者”",
+          "link": "https://www.ftchinese.com/story/39f2fea8-afc3-4580-9bc8-cb76ee1a43a0",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "万物新生借“不止回收 严选二手”新战略保持强劲增长",
-          "link": "https://www.ftchinese.com/story/c05abbaa-6033-407c-a363-436397aa8a99",
-          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "title": "在伦敦经营中国味道",
+          "link": "https://www.ftchinese.com/story/fb1bf96e-cb9a-4dda-ae6f-7c3af5448eb7",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "特朗普稀土外交取得了哪些成效？",
-          "link": "https://www.ftchinese.com/story/8de3f889-2c14-4365-8a1a-0fd30857c5a2",
-          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "title": "光的回环：追溯森万里子的创作之源",
+          "link": "https://www.ftchinese.com/story/9d83edaf-aaed-4dc2-a2fc-ec64b554196a",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从营销自动化到品牌增长智能",
-          "link": "https://www.ftchinese.com/story/4b26fcc6-03cc-438d-b6fe-d053ed2a81af",
-          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "title": "艺术家蔡小松：我希望把水墨的可能性再推进一步",
+          "link": "https://www.ftchinese.com/story/bbe53e54-cb2d-4243-a24d-c5da3550e152",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "学渣班里考前十，有什么用？",
-          "link": "https://www.ftchinese.com/story/bec7cb88-6fe2-48c5-ba2d-03cb778e0320",
-          "date": "Tue, 01 Dec 2026 16:00:00 GMT",
+          "title": "“记住我”：深入皮诺收藏的影像杰作",
+          "link": "https://www.ftchinese.com/story/7b97ac48-c716-4cfc-a46d-c659e3844f15",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "汇量科技AI红利消退，广告业务增长放缓",
-          "link": "https://www.ftchinese.com/story/d0413b31-9f8c-458f-8663-63199bdedec1",
-          "date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "title": "人工智能如何影响就业结构与收入分配？",
+          "link": "https://www.ftchinese.com/story/1fb8c4be-e29c-4b27-ba65-e99fb7b9a654",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "凯乐士科技全球布局提速,新美巴三地网点启用",
-          "link": "https://www.ftchinese.com/story/0889b6e2-cce1-489e-9d5f-2c40cb6b7690",
-          "date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "title": "中国新零售转战潮玩 新业务首度贡献收入",
+          "link": "https://www.ftchinese.com/story/6b1ef876-510a-49ff-bcf4-628191795ee8",
+          "date": "Wed, 02 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "德国婴儿潮一代退休对房产价格影响几何？",
-          "link": "https://www.ftchinese.com/story/b28b0be0-89b7-43af-9862-a9df4114763b",
-          "date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "title": "每周时事分析：朝核议题无进展，中朝关系难行远",
+          "link": "https://www.ftchinese.com/story/3f67bcc3-09d4-44ab-baf8-f0f061dd12ac",
+          "date": "Wed, 02 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
