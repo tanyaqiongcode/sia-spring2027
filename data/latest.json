@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-04T01:25:54.796320+00:00",
-  "partial": false,
+  "updated": "2026-12-05T08:20:56.983792+00:00",
+  "partial": true,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Ex-Trump adviser John Bolton jailed",
+          "link": "http://www.bbc.co.uk/programmes/p0prm60c",
+          "date": "Sat, 05 Dec 2026 03:49:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prm5x6.mp3"
+        },
+        {
+          "title": "Five killed in explosion at Russian nuclear facility",
+          "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
+          "date": "Fri, 04 Dec 2026 16:08:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3"
+        },
+        {
+          "title": "Jensen Huang gets fierce public grilling in Congress",
+          "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
+          "date": "Fri, 04 Dec 2026 05:15:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3"
+        },
         {
           "title": "This year's El Niño weather pattern strongest ever",
           "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
@@ -36,24 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
           "date": "Tue, 01 Dec 2026 16:53:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3"
-        },
-        {
-          "title": "US judge halts firing squad execution of army killer",
-          "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
-          "date": "Tue, 01 Dec 2026 05:25:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqqm0b.mp3"
-        },
-        {
-          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
-          "link": "http://www.bbc.co.uk/programmes/p0pqnv8k",
-          "date": "Mon, 30 Nov 2026 16:37:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqnsmg.mp3"
-        },
-        {
-          "title": "Spain's right-wing parties claim election victory",
-          "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
-          "date": "Mon, 30 Nov 2026 05:26:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3"
         }
       ]
     },
@@ -62,6 +62,12 @@
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "The World’s Largest Wildlife Crossing Opens in California",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3",
+          "date": "Fri, 04 Dec 2026 14:40:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3"
+        },
         {
           "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3",
@@ -103,12 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7345720081.mp3",
           "date": "Wed, 18 Nov 2026 11:59:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7345720081.mp3"
-        },
-        {
-          "title": "Spacex’s Starship Makes History With Midair Catch Upon Return to Earth",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3321612276.mp3",
-          "date": "Tue, 17 Nov 2026 12:56:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3321612276.mp3"
         }
       ]
     },
@@ -165,13 +165,44 @@
           "date": "Tue, 24 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pppbbh.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ft-bilingual",
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "无人机起家　酷芯赴港考验端侧AI估值",
+          "link": "https://www.ftchinese.com/story/c81744bc-15fc-43de-bed9-9b822589c650",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中俄美元首峰会的16个看点",
+          "link": "https://www.ftchinese.com/story/f85df3d3-39d1-4b36-8d54-e225247fa99b",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "在英国生活多年，就能自动读懂英国公民社会吗？",
+          "link": "https://www.ftchinese.com/story/6e77fcc6-236a-42ef-b108-c4e70f1382f6",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "数字化策略见成效　现代牙科笑逐颜开",
+          "link": "https://www.ftchinese.com/story/f2fa25b3-f80d-491e-a395-e4c2c9dd2a25",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "AI检测乱象：传播学者从教室前线看社会信任危机",
+          "link": "https://www.ftchinese.com/story/424a7e57-7c79-41f0-8bd7-8a5ce97ddaed",
+          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "回望理查德·达德：“艺术家可能成为幻觉最大的受害者”",
           "link": "https://www.ftchinese.com/story/39f2fea8-afc3-4580-9bc8-cb76ee1a43a0",
@@ -188,36 +219,6 @@
           "title": "光的回环：追溯森万里子的创作之源",
           "link": "https://www.ftchinese.com/story/9d83edaf-aaed-4dc2-a2fc-ec64b554196a",
           "date": "Thu, 03 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "艺术家蔡小松：我希望把水墨的可能性再推进一步",
-          "link": "https://www.ftchinese.com/story/bbe53e54-cb2d-4243-a24d-c5da3550e152",
-          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "“记住我”：深入皮诺收藏的影像杰作",
-          "link": "https://www.ftchinese.com/story/7b97ac48-c716-4cfc-a46d-c659e3844f15",
-          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "人工智能如何影响就业结构与收入分配？",
-          "link": "https://www.ftchinese.com/story/1fb8c4be-e29c-4b27-ba65-e99fb7b9a654",
-          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中国新零售转战潮玩 新业务首度贡献收入",
-          "link": "https://www.ftchinese.com/story/6b1ef876-510a-49ff-bcf4-628191795ee8",
-          "date": "Wed, 02 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "每周时事分析：朝核议题无进展，中朝关系难行远",
-          "link": "https://www.ftchinese.com/story/3f67bcc3-09d4-44ab-baf8-f0f061dd12ac",
-          "date": "Wed, 02 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
