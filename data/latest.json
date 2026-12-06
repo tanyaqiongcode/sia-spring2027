@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-05T08:20:56.983792+00:00",
-  "partial": true,
+  "updated": "2026-12-06T08:05:10.690808+00:00",
+  "partial": false,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US military executes Fort Hood killer by firing squad",
+          "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
+          "date": "Sun, 06 Dec 2026 03:50:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3"
+        },
+        {
+          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+          "link": "http://www.bbc.co.uk/programmes/p0prhpss",
+          "date": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3"
+        },
         {
           "title": "Ex-Trump adviser John Bolton jailed",
           "link": "http://www.bbc.co.uk/programmes/p0prm60c",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pr215s",
           "date": "Wed, 02 Dec 2026 14:35:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr1zyd.mp3"
-        },
-        {
-          "title": "British screen legend Michael Caine dies aged 93",
-          "link": "http://www.bbc.co.uk/programmes/p0pqyvr1",
-          "date": "Wed, 02 Dec 2026 05:29:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqyvdg.mp3"
-        },
-        {
-          "title": "North Korea leader on historic visit to China",
-          "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
-          "date": "Tue, 01 Dec 2026 16:53:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3"
         }
       ]
     },
@@ -118,13 +118,13 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
         {
-          "title": "Jensen Huang in the Senate and remembering Warren Buffett",
+          "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gbb",
           "date": "Thu, 03 Dec 2026 19:50:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prc0x1.mp3"
         },
         {
-          "title": "What did Warren Buffett do for investing?",
+          "title": "Power Players: What did Warren Buffett do for investing?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmc",
           "date": "Wed, 02 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr4c76.mp3"
@@ -165,8 +165,7 @@
           "date": "Tue, 24 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pppbbh.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "ft-bilingual",
