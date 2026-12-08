@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:52:38.489106+00:00",
+  "updated": "2026-12-08T11:12:46.633681+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "NASA publishes 'magical' first images from new telescope",
+          "link": "http://www.bbc.co.uk/programmes/p0ps164l",
+          "date": "Tue, 08 Dec 2026 05:53:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3"
+        },
+        {
+          "title": "Global battery giant suffers cyber attack",
+          "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
+          "date": "Mon, 07 Dec 2026 16:05:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3"
+        },
         {
           "title": "Eisenkot announces new government to oust Netanyahu",
           "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
           "date": "Fri, 04 Dec 2026 16:08:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3"
-        },
-        {
-          "title": "Jensen Huang gets fierce public grilling in Congress",
-          "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
-          "date": "Fri, 04 Dec 2026 05:15:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3"
-        },
-        {
-          "title": "This year's El Niño weather pattern strongest ever",
-          "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
-          "date": "Thu, 03 Dec 2026 16:32:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr9461.mp3"
         }
       ]
     },
@@ -62,6 +62,12 @@
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "Gaza’s Tent Cities Flood Amid Heavy Rains",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3",
+          "date": "Mon, 07 Dec 2026 12:57:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3"
+        },
         {
           "title": "The World’s Largest Wildlife Crossing Opens in California",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3",
@@ -103,12 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3862194444.mp3",
           "date": "Thu, 19 Nov 2026 14:25:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3862194444.mp3"
-        },
-        {
-          "title": "A New Octopus Study Spotlights Nature’s Most Extreme Escape Artists",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7345720081.mp3",
-          "date": "Wed, 18 Nov 2026 11:59:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7345720081.mp3"
         }
       ]
     },
@@ -117,6 +117,12 @@
       "name": "BBC Business Daily",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
+        {
+          "title": "Follow the Money: Why do real Christmas trees cost so much this year?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8grx",
+          "date": "Mon, 07 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prxxxs.mp3"
+        },
         {
           "title": "The cult of the tech founder",
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggw",
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8gb9",
           "date": "Thu, 26 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq38zb.mp3"
-        },
-        {
-          "title": "Power Players: Why did Trump want Jensen Huang back at Nvidia?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gmb",
-          "date": "Wed, 25 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppyl03.mp3"
         }
       ]
     },
@@ -173,51 +173,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "从License-in到共同开发：一家美国药企眼中的中国创新药",
-          "link": "https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5",
+          "title": "宏力集团押注美国电池商 谋从钢材转型",
+          "link": "https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d",
+          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "“集中统一”还是“各显神通”？“一带一路”所展现的中国战略协调能力",
+          "link": "https://www.ftchinese.com/story/d8ae4fbd-7915-4e6e-91b6-3187a7f2bd42",
+          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2026年德国对华政策：“中等强国”心态贯穿始终的一年",
+          "link": "https://www.ftchinese.com/story/1d5e140d-ecd0-4d78-aa43-b3aae7e94176",
+          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "从自由贸易到管理型贸易（二）",
+          "link": "https://www.ftchinese.com/story/3d771749-698b-463b-8246-bed4d684d576",
+          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "展望2027：旧问题与新变量",
+          "link": "https://www.ftchinese.com/story/22500fb8-d0a3-45fa-bd6a-d72241a83dc7",
           "date": "Sun, 06 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "展望2027：AI还是那条投资主线吗？",
-          "link": "https://www.ftchinese.com/story/c737dc03-08e9-465d-a2f6-7decf94df07d",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+          "title": "新政权两周年，叙利亚的喜与忧",
+          "link": "https://www.ftchinese.com/story/aa04eff4-408c-4863-8979-212cb0242cee",
+          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "一周世界舆论聚焦：金正恩访华的几个观察点",
-          "link": "https://www.ftchinese.com/story/0672b58f-6c60-405c-b066-e0df4c64a03d",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+          "title": "七千亿市值泡汤 恒大汽车难逃退市命运",
+          "link": "https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52",
+          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "变动中的台湾民主——略谈2026年台湾“九合一”大选",
-          "link": "https://www.ftchinese.com/story/d79af868-69ac-4c0b-b481-4201856a0571",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "当竞业名单越拉越长，谁为消失的创新买单？",
-          "link": "https://www.ftchinese.com/story/56375ffa-c244-450b-a0d4-488a4af6ede5",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中日关系越是复杂，越需要坚持“两个区分”",
-          "link": "https://www.ftchinese.com/story/fc64de99-3112-4b6a-b112-4cec24f61058",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "魏科：伪科学与虚假叙事正在拖慢全球气候行动",
-          "link": "https://www.ftchinese.com/story/e5f64105-0271-4954-938c-03392f7d2bac",
-          "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "无人机起家　酷芯赴港考验端侧AI估值",
-          "link": "https://www.ftchinese.com/story/c81744bc-15fc-43de-bed9-9b822589c650",
-          "date": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "title": "从License-in到共同开发：一家美国药企眼中的中国创新药",
+          "link": "https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5",
+          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
