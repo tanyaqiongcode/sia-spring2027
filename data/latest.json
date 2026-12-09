@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T11:12:46.633681+00:00",
-  "partial": false,
+  "updated": "2026-12-09T11:55:55.066312+00:00",
+  "partial": true,
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -55,7 +55,8 @@
           "date": "Fri, 04 Dec 2026 16:08:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "cnn10",
@@ -118,7 +119,13 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
         {
-          "title": "Follow the Money: Why do real Christmas trees cost so much this year?",
+          "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
+          "link": "http://www.bbc.co.uk/programmes/w3ct98t0",
+          "date": "Tue, 08 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps39gk.mp3"
+        },
+        {
+          "title": "Follow the money: Why do real Christmas trees cost so much this year?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8grx",
           "date": "Mon, 07 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prxxxs.mp3"
@@ -158,12 +165,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggv",
           "date": "Sun, 29 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7zmc.mp3"
-        },
-        {
-          "title": "Taking stock: Trump brings back tariffs and tech bosses",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gb9",
-          "date": "Thu, 26 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq38zb.mp3"
         }
       ]
     },
@@ -173,51 +174,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "宏力集团押注美国电池商 谋从钢材转型",
-          "link": "https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d",
-          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "title": "地缘政治日趋严峻 招商局海外布局接连受挫",
+          "link": "https://www.ftchinese.com/story/39cd2e18-9294-4e72-bf75-a32b396c7e5e",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "“集中统一”还是“各显神通”？“一带一路”所展现的中国战略协调能力",
-          "link": "https://www.ftchinese.com/story/d8ae4fbd-7915-4e6e-91b6-3187a7f2bd42",
-          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "title": "机关与企业养老金差距为何扩大？",
+          "link": "https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "2026年德国对华政策：“中等强国”心态贯穿始终的一年",
-          "link": "https://www.ftchinese.com/story/1d5e140d-ecd0-4d78-aa43-b3aae7e94176",
-          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "title": "选后谈蓝白分合、胜败：新竹县与台北市",
+          "link": "https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从自由贸易到管理型贸易（二）",
-          "link": "https://www.ftchinese.com/story/3d771749-698b-463b-8246-bed4d684d576",
-          "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+          "title": "中企出海美国2026：进入冰封，扎根分化",
+          "link": "https://www.ftchinese.com/story/f82a9b83-f3f5-4128-9fc4-fe37f919c623",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "展望2027：旧问题与新变量",
-          "link": "https://www.ftchinese.com/story/22500fb8-d0a3-45fa-bd6a-d72241a83dc7",
-          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "title": "黄仁勋之后，轮到马斯克",
+          "link": "https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "新政权两周年，叙利亚的喜与忧",
-          "link": "https://www.ftchinese.com/story/aa04eff4-408c-4863-8979-212cb0242cee",
-          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "title": "零元面馆争议：慈善、市场与公共治理的边界",
+          "link": "https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "七千亿市值泡汤 恒大汽车难逃退市命运",
-          "link": "https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52",
-          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "title": "2027年中央经济工作会议和政策展望",
+          "link": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从License-in到共同开发：一家美国药企眼中的中国创新药",
-          "link": "https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5",
-          "date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "title": "从Minimax说起：不存在的AGI梦想",
+          "link": "https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
