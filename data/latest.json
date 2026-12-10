@@ -1,12 +1,36 @@
 {
-  "updated": "2026-12-09T11:55:55.066312+00:00",
-  "partial": true,
+  "updated": "2026-12-10T14:49:13.344735+00:00",
+  "partial": false,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Nvidia cuts Jensen Huang's salary to $1",
+          "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
+          "date": "Thu, 10 Dec 2026 05:39:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3"
+        },
+        {
+          "title": "An impromptu public holiday takes place in Iran",
+          "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
+          "date": "Wed, 09 Dec 2026 16:08:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3"
+        },
+        {
+          "title": "Chinese executive accused of smuggling Nvidia chips to China",
+          "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
+          "date": "Wed, 09 Dec 2026 05:34:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3"
+        },
+        {
+          "title": "Germany gets first far-right state premier since WW2",
+          "link": "http://www.bbc.co.uk/programmes/p0ps52pp",
+          "date": "Tue, 08 Dec 2026 16:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3"
+        },
         {
           "title": "NASA publishes 'magical' first images from new telescope",
           "link": "http://www.bbc.co.uk/programmes/p0ps164l",
@@ -30,39 +54,26 @@
           "link": "http://www.bbc.co.uk/programmes/p0prgyxf",
           "date": "Sun, 06 Dec 2026 20:00:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3"
-        },
-        {
-          "title": "US military executes Fort Hood killer by firing squad",
-          "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
-          "date": "Sun, 06 Dec 2026 03:50:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3"
-        },
-        {
-          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
-          "link": "http://www.bbc.co.uk/programmes/p0prhpss",
-          "date": "Sat, 05 Dec 2026 12:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3"
-        },
-        {
-          "title": "Ex-Trump adviser John Bolton jailed",
-          "link": "http://www.bbc.co.uk/programmes/p0prm60c",
-          "date": "Sat, 05 Dec 2026 03:49:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prm5x6.mp3"
-        },
-        {
-          "title": "Five killed in explosion at Russian nuclear facility",
-          "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
-          "date": "Fri, 04 Dec 2026 16:08:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "Nasa’s Newest Telescope Captures Its First Images of the ‘Invisible Universe’",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3433766978.mp3",
+          "date": "Wed, 09 Dec 2026 15:14:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3433766978.mp3"
+        },
+        {
+          "title": "The Search for Malaysia Airlines Flight MH370 Resumes… 12 Years Later",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2249650521.mp3",
+          "date": "Tue, 08 Dec 2026 05:00:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2249650521.mp3"
+        },
         {
           "title": "Gaza’s Tent Cities Flood Amid Heavy Rains",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3",
@@ -98,18 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3",
           "date": "Mon, 30 Nov 2026 18:03:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3"
-        },
-        {
-          "title": "26 Years Later: The US Loses Its Measles-Free Status",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4396426804.mp3",
-          "date": "Fri, 20 Nov 2026 12:38:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4396426804.mp3"
-        },
-        {
-          "title": "How a California Freeway Ban Could Impact a Self-Driving Car Company",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3862194444.mp3",
-          "date": "Thu, 19 Nov 2026 14:25:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3862194444.mp3"
         }
       ]
     },
@@ -118,6 +117,12 @@
       "name": "BBC Business Daily",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
+        {
+          "title": "Power Players: Will AI lead to more hacks?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gmd",
+          "date": "Wed, 09 Dec 2026 23:13:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psdsvf.mp3"
+        },
         {
           "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
           "link": "http://www.bbc.co.uk/programmes/w3ct98t0",
@@ -159,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8grw",
           "date": "Mon, 30 Nov 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqmk5s.mp3"
-        },
-        {
-          "title": "How vulnerable is critical infrastructure?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8ggv",
-          "date": "Sun, 29 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7zmc.mp3"
         }
       ]
     },
@@ -174,6 +173,42 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
+          "title": "投资者爱上酸枣滋味 齐云山股价飙升",
+          "link": "https://www.ftchinese.com/story/314c0bea-7967-4678-978b-b4128a1845c7",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "每周时事分析：英伟达已成为地缘政治标志",
+          "link": "https://www.ftchinese.com/story/d8147a8d-8d9e-4b45-ab65-d63119d63d78",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "俄乌战争外溢与欧洲战略自主",
+          "link": "https://www.ftchinese.com/story/98d1bdd8-7a9d-4ac8-b8c0-0726ecc45cba",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "AI会怎样改变商学院？",
+          "link": "https://www.ftchinese.com/story/88eeac3b-5d18-4aad-be58-eea33deed3b4",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "如何使董事会运行更有效？",
+          "link": "https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "第一代农民工已经老去，他们该如何退休？",
+          "link": "https://www.ftchinese.com/story/c01448e7-26b3-44dd-8184-fb22569fd8d5",
+          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "地缘政治日趋严峻 招商局海外布局接连受挫",
           "link": "https://www.ftchinese.com/story/39cd2e18-9294-4e72-bf75-a32b396c7e5e",
           "date": "Tue, 08 Dec 2026 16:00:00 GMT",
@@ -182,42 +217,6 @@
         {
           "title": "机关与企业养老金差距为何扩大？",
           "link": "https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "选后谈蓝白分合、胜败：新竹县与台北市",
-          "link": "https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中企出海美国2026：进入冰封，扎根分化",
-          "link": "https://www.ftchinese.com/story/f82a9b83-f3f5-4128-9fc4-fe37f919c623",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "黄仁勋之后，轮到马斯克",
-          "link": "https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "零元面馆争议：慈善、市场与公共治理的边界",
-          "link": "https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2027年中央经济工作会议和政策展望",
-          "link": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "从Minimax说起：不存在的AGI梦想",
-          "link": "https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348",
           "date": "Tue, 08 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
