@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:49:13.344735+00:00",
+  "updated": "2026-12-11T15:42:02.915467+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Eisenkot ousts Netanyahu as Israeli PM",
+          "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
+          "date": "Fri, 11 Dec 2026 06:02:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3"
+        },
+        {
+          "title": "2027 is predicted to be hottest year on record",
+          "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
+          "date": "Thu, 10 Dec 2026 15:36:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3"
+        },
         {
           "title": "Nvidia cuts Jensen Huang's salary to $1",
           "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
           "date": "Mon, 07 Dec 2026 16:05:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3"
-        },
-        {
-          "title": "Eisenkot announces new government to oust Netanyahu",
-          "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
-          "date": "Mon, 07 Dec 2026 05:21:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3"
-        },
-        {
-          "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-          "link": "http://www.bbc.co.uk/programmes/p0prgyxf",
-          "date": "Sun, 06 Dec 2026 20:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3"
         }
       ]
     },
@@ -62,6 +62,18 @@
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "New Data Shows the Planet Just Exceeded an Alarming Milestone for the First Time",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6787253312.mp3",
+          "date": "Fri, 11 Dec 2026 12:56:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6787253312.mp3"
+        },
+        {
+          "title": "This Cave Painting Has the Oldest Hand Print on the Planet",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4413122454.mp3",
+          "date": "Thu, 10 Dec 2026 17:17:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4413122454.mp3"
+        },
         {
           "title": "Nasa’s Newest Telescope Captures Its First Images of the ‘Invisible Universe’",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3433766978.mp3",
@@ -97,18 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3",
           "date": "Wed, 02 Dec 2026 12:30:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3"
-        },
-        {
-          "title": "Will AI Kill This 100-Year-Old Film Technique? One Director Says It’s up to You",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5601858824.mp3",
-          "date": "Tue, 01 Dec 2026 16:59:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5601858824.mp3"
-        },
-        {
-          "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3",
-          "date": "Mon, 30 Nov 2026 18:03:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3"
         }
       ]
     },
@@ -118,7 +118,13 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
         {
-          "title": "Power Players: Will AI lead to more hacks?",
+          "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gbc",
+          "date": "Fri, 11 Dec 2026 00:01:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psk8ty.mp3"
+        },
+        {
+          "title": "Power players: Will AI lead to more hacks?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmd",
           "date": "Wed, 09 Dec 2026 23:13:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psdsvf.mp3"
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct98sz",
           "date": "Tue, 01 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvtt1.mp3"
-        },
-        {
-          "title": "Follow the Money: The jumper you bought and sent back",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8grw",
-          "date": "Mon, 30 Nov 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqmk5s.mp3"
         }
       ]
     },
@@ -173,51 +173,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "投资者爱上酸枣滋味 齐云山股价飙升",
-          "link": "https://www.ftchinese.com/story/314c0bea-7967-4678-978b-b4128a1845c7",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "title": "存储股风浪正急，晶存科技逆风招股",
+          "link": "https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "每周时事分析：英伟达已成为地缘政治标志",
-          "link": "https://www.ftchinese.com/story/d8147a8d-8d9e-4b45-ab65-d63119d63d78",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "title": "从纽约到伦敦：梁杰财遇害事件与第一代华人的公民参与",
+          "link": "https://www.ftchinese.com/story/6ebad436-7f32-4287-96bb-24fe475db173",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "俄乌战争外溢与欧洲战略自主",
-          "link": "https://www.ftchinese.com/story/98d1bdd8-7a9d-4ac8-b8c0-0726ecc45cba",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "title": "从黄仁勋到梁杰财：美中博弈下华人的额外身份成本",
+          "link": "https://www.ftchinese.com/story/8050d0c9-51bb-4d60-b4ec-a2765af9ec13",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "AI会怎样改变商学院？",
-          "link": "https://www.ftchinese.com/story/88eeac3b-5d18-4aad-be58-eea33deed3b4",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "title": "《悲惨世界》：当欧洲人试图理解沙威",
+          "link": "https://www.ftchinese.com/story/844403a4-825f-44b7-a624-9913683085e2",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "如何使董事会运行更有效？",
-          "link": "https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "title": "风味因何而流传？",
+          "link": "https://www.ftchinese.com/story/f9b7889f-d1e1-4ed5-9051-28a6fd3b50fb",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "第一代农民工已经老去，他们该如何退休？",
-          "link": "https://www.ftchinese.com/story/c01448e7-26b3-44dd-8184-fb22569fd8d5",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "title": "指挥家叶咏诗：让音乐走入更多人生",
+          "link": "https://www.ftchinese.com/story/ddd0b310-6ebc-4afa-b25c-e54be7202236",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "地缘政治日趋严峻 招商局海外布局接连受挫",
-          "link": "https://www.ftchinese.com/story/39cd2e18-9294-4e72-bf75-a32b396c7e5e",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "title": "张颂仁：中国当代艺术应该向历史取经",
+          "link": "https://www.ftchinese.com/story/3df8581b-1aa2-44eb-bdf9-df5b650a2e86",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "机关与企业养老金差距为何扩大？",
-          "link": "https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559",
-          "date": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "title": "《一切如你所见》：当你可以看见一切，却为何远离了真相？",
+          "link": "https://www.ftchinese.com/story/7a50383f-aa35-4949-8ce7-ceb208213ff4",
+          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
