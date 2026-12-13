@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-12T15:02:10.496316+00:00",
-  "partial": false,
+  "updated": "2026-12-13T13:48:57.830461+00:00",
+  "partial": true,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Serbia in mourning after deadly explosion at weapons factory",
+          "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
+          "date": "Sun, 13 Dec 2026 04:38:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3"
+        },
         {
           "title": "The Happy Pod: Birthday wishes to our baby, from the world",
           "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
@@ -48,12 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
           "date": "Wed, 09 Dec 2026 16:08:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3"
-        },
-        {
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
-          "date": "Wed, 09 Dec 2026 05:34:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3"
         }
       ]
     },
@@ -165,13 +165,38 @@
           "date": "Tue, 01 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvtt1.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ft-bilingual",
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "懂解剖术语的AI，未必教得会你发力",
+          "link": "https://www.ftchinese.com/story/8e864f89-8f54-4ab4-b0cd-f34e90b88c67",
+          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2027年，欧盟想开好“中欧势均力敌”这场局",
+          "link": "https://www.ftchinese.com/story/025a860c-426a-4671-93fb-2b1f3b330f32",
+          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "人才回流：中美科技竞争的新变量",
+          "link": "https://www.ftchinese.com/story/9cf565ca-d1ad-465b-861a-7a954900990a",
+          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "税的明规则和潜规则",
+          "link": "https://www.ftchinese.com/story/5c5d16e9-016c-4bbd-a049-7ef5db698dc3",
+          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "存储股风浪正急，晶存科技逆风招股",
           "link": "https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b",
@@ -193,30 +218,6 @@
         {
           "title": "《悲惨世界》：当欧洲人试图理解沙威",
           "link": "https://www.ftchinese.com/story/844403a4-825f-44b7-a624-9913683085e2",
-          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "风味因何而流传？",
-          "link": "https://www.ftchinese.com/story/f9b7889f-d1e1-4ed5-9051-28a6fd3b50fb",
-          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "指挥家叶咏诗：让音乐走入更多人生",
-          "link": "https://www.ftchinese.com/story/ddd0b310-6ebc-4afa-b25c-e54be7202236",
-          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "张颂仁：中国当代艺术应该向历史取经",
-          "link": "https://www.ftchinese.com/story/3df8581b-1aa2-44eb-bdf9-df5b650a2e86",
-          "date": "Thu, 10 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "《一切如你所见》：当你可以看见一切，却为何远离了真相？",
-          "link": "https://www.ftchinese.com/story/7a50383f-aa35-4949-8ce7-ceb208213ff4",
           "date": "Thu, 10 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
