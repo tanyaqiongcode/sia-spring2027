@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-14T14:50:03.874103+00:00",
-  "partial": false,
+  "updated": "2026-12-15T19:48:52.882314+00:00",
+  "partial": true,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange",
+          "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
+          "date": "Tue, 15 Dec 2026 15:58:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3"
+        },
+        {
+          "title": "G20 summit overshadowed by Putin video call",
+          "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
+          "date": "Tue, 15 Dec 2026 06:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3"
+        },
+        {
+          "title": "Woman drugged and raped by husband speaks to BBC",
+          "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
+          "date": "Mon, 14 Dec 2026 16:41:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3"
+        },
         {
           "title": "World leaders gathering in Florida ahead of G20 summit",
           "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
@@ -36,24 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
           "date": "Sat, 12 Dec 2026 04:38:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psxjkv.mp3"
-        },
-        {
-          "title": "Passport hacker: 'I wanted to expose security risk'",
-          "link": "http://www.bbc.co.uk/programmes/p0psrxh3",
-          "date": "Fri, 11 Dec 2026 16:16:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3"
-        },
-        {
-          "title": "Eisenkot ousts Netanyahu as Israeli PM",
-          "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
-          "date": "Fri, 11 Dec 2026 06:02:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3"
-        },
-        {
-          "title": "2027 is predicted to be hottest year on record",
-          "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
-          "date": "Thu, 10 Dec 2026 15:36:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3"
         }
       ]
     },
@@ -62,6 +62,12 @@
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "After Weeks of Silence, NASA Hears Back From Its Farthest Deep-Space Probe",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3065938991.mp3",
+          "date": "Tue, 15 Dec 2026 13:45:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3065938991.mp3"
+        },
         {
           "title": "Benjamin Netanyahu Ousted as Prime Minister of Israel",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6681530908.mp3",
@@ -103,12 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3",
           "date": "Fri, 04 Dec 2026 14:40:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3"
-        },
-        {
-          "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3",
-          "date": "Thu, 03 Dec 2026 17:00:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3"
         }
       ]
     },
@@ -165,7 +165,8 @@
           "date": "Wed, 02 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr4c76.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ft-bilingual",
@@ -173,27 +174,39 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "若羽臣靠品牌管理带动高速增长 但营销代价也不菲",
-          "link": "https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "title": "金嗓子盈利告急 收购电子商务公司自救",
+          "link": "https://www.ftchinese.com/story/d009f745-497f-4eca-85b3-7326522aa1b9",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "梁杰财纽约遇害案：治安、司法与族群身份的三重拷问",
-          "link": "https://www.ftchinese.com/story/63546d37-6cb9-4dd6-a7ae-624119de5931",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "title": "梁杰财事件伦敦游行之后，如何将万人动员转化为政治影响力？",
+          "link": "https://www.ftchinese.com/story/66c956cd-ca8b-4be3-be58-449e8b9caaee",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "一周世界舆论聚焦：中美俄拟构建战略稳定关系",
-          "link": "https://www.ftchinese.com/story/fde0e183-51ef-47ff-b757-fef7d23454d8",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "title": "激辩声中，德国养老金制度究竟会如何改革？",
+          "link": "https://www.ftchinese.com/story/f38c082c-2436-4856-9a1f-7d9c4bf706aa",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "“矫治优先”还是加强打击犯罪？——从纽约华人抗议浪潮看美国刑事司法理念之争",
-          "link": "https://www.ftchinese.com/story/f2016961-ebdd-4c33-869d-86d8a7f7b042",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+          "title": "2027年，全球气候将迎来怎样的考验？",
+          "link": "https://www.ftchinese.com/story/143eec37-7b33-465f-82ff-cdf452cd7166",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中国企业全球化的难题与红牛的解法",
+          "link": "https://www.ftchinese.com/story/3137866e-a232-4c94-83a9-69435bc0986b",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "从“师生互扇耳光”谈师道尊严的边界",
+          "link": "https://www.ftchinese.com/story/1b78c21b-fa1c-4d0c-ba29-f1fffa06cdcf",
+          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
@@ -203,20 +216,8 @@
           "audio": ""
         },
         {
-          "title": "中美关系是否已经触底？脆弱的平衡能维持多久？",
-          "link": "https://www.ftchinese.com/story/1625b92b-a4cf-43af-a76f-63abaa1436ba",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "懂解剖术语的AI，未必教得会你发力",
-          "link": "https://www.ftchinese.com/story/8e864f89-8f54-4ab4-b0cd-f34e90b88c67",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2027年，欧盟想开好“中欧势均力敌”这场局",
-          "link": "https://www.ftchinese.com/story/025a860c-426a-4671-93fb-2b1f3b330f32",
+          "title": "若羽臣靠品牌管理带动高速增长 但营销代价也不菲",
+          "link": "https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644",
           "date": "Sun, 13 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
