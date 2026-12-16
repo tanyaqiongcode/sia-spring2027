@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:48:52.882314+00:00",
+  "updated": "2026-12-16T11:54:58.670459+00:00",
   "partial": true,
   "feeds": [
     {
@@ -55,7 +55,8 @@
           "date": "Sat, 12 Dec 2026 04:38:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psxjkv.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "cnn10",
@@ -118,6 +119,18 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
       "items": [
         {
+          "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
+          "link": "http://www.bbc.co.uk/programmes/w3ct98t1",
+          "date": "Tue, 15 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptf41x.mp3"
+        },
+        {
+          "title": "Follow the money: The gift cards we do not spend",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gry",
+          "date": "Mon, 14 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt619d.mp3"
+        },
+        {
           "title": "Can China win the AI race without advanced chips?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggx",
           "date": "Sun, 13 Dec 2026 21:30:00 +0000",
@@ -130,19 +143,19 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psk8ty.mp3"
         },
         {
-          "title": "Power players: Are we losing the war against cybercrime?",
+          "title": "Power Players: Are we losing the war against cybercrime?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmd",
           "date": "Wed, 09 Dec 2026 23:13:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psdsvf.mp3"
         },
         {
-          "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
+          "title": "Founders: How Caecilia Chu built YouTrip after 200 rejections",
           "link": "http://www.bbc.co.uk/programmes/w3ct98t0",
           "date": "Tue, 08 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps39gk.mp3"
         },
         {
-          "title": "Follow the money: Why do real Christmas trees cost so much this year?",
+          "title": "Follow the Money: Why are real Christmas trees so expensive?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8grx",
           "date": "Mon, 07 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prxxxs.mp3"
@@ -152,27 +165,50 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggw",
           "date": "Sun, 06 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prwkv8.mp3"
-        },
-        {
-          "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gbb",
-          "date": "Thu, 03 Dec 2026 19:50:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prc0x1.mp3"
-        },
-        {
-          "title": "Power Players: What did Warren Buffett do for investing?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gmc",
-          "date": "Wed, 02 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr4c76.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "ft-bilingual",
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "二手车贷急跳水 易鑫全年利润料大跌",
+          "link": "https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "逾万人走上伦敦街头： 拒绝暴力， 不再沉默！——亲历伦敦“与Jacky同行”和平悼念大游行",
+          "link": "https://www.ftchinese.com/story/6fc4fe37-7d48-4f88-bc76-b7493bfad7b2",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "梁杰财案会导致海外华人右转吗？",
+          "link": "https://www.ftchinese.com/story/47978dc8-934c-4187-8545-c65ee2732aac",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "COP31电气化承诺：并非听起来那么简单",
+          "link": "https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "复盘英伟达黄仁勋事件",
+          "link": "https://www.ftchinese.com/story/272a156c-3238-4917-81cb-9e90eb18b6e8",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "国产算力悄悄跨过盈亏平衡拐点",
+          "link": "https://www.ftchinese.com/story/f932afd8-5be8-42c2-8db0-ec3308940cb7",
+          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "金嗓子盈利告急 收购电子商务公司自救",
           "link": "https://www.ftchinese.com/story/d009f745-497f-4eca-85b3-7326522aa1b9",
@@ -183,42 +219,6 @@
           "title": "梁杰财事件伦敦游行之后，如何将万人动员转化为政治影响力？",
           "link": "https://www.ftchinese.com/story/66c956cd-ca8b-4be3-be58-449e8b9caaee",
           "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "激辩声中，德国养老金制度究竟会如何改革？",
-          "link": "https://www.ftchinese.com/story/f38c082c-2436-4856-9a1f-7d9c4bf706aa",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2027年，全球气候将迎来怎样的考验？",
-          "link": "https://www.ftchinese.com/story/143eec37-7b33-465f-82ff-cdf452cd7166",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中国企业全球化的难题与红牛的解法",
-          "link": "https://www.ftchinese.com/story/3137866e-a232-4c94-83a9-69435bc0986b",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "从“师生互扇耳光”谈师道尊严的边界",
-          "link": "https://www.ftchinese.com/story/1b78c21b-fa1c-4d0c-ba29-f1fffa06cdcf",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "谁在制造世界？——制造业，全球经济不能失去的根基",
-          "link": "https://www.ftchinese.com/story/e225fda1-2c4e-4e0b-8c3f-ab5c755960c8",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "若羽臣靠品牌管理带动高速增长 但营销代价也不菲",
-          "link": "https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644",
-          "date": "Sun, 13 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
