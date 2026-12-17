@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:54:58.670459+00:00",
+  "updated": "2026-12-17T06:30:51.012444+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,24 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "UN peacekeepers killed by Israeli artillery in Syria",
+          "link": "http://www.bbc.co.uk/programmes/p0ptp7xg",
+          "date": "Thu, 17 Dec 2026 05:50:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptp79h.mp3"
+        },
+        {
+          "title": "Hopes fade for Indian miners missing after blast",
+          "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
+          "date": "Wed, 16 Dec 2026 16:11:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3"
+        },
+        {
+          "title": "G20 wraps but AI and Ukraine divisions remain",
+          "link": "http://www.bbc.co.uk/programmes/p0pth197",
+          "date": "Wed, 16 Dec 2026 05:44:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3"
+        },
         {
           "title": "Russia and Ukraine begin largest prisoner exchange",
           "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
@@ -36,33 +54,20 @@
           "link": "http://www.bbc.co.uk/programmes/p0psq520",
           "date": "Sun, 13 Dec 2026 20:00:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psq4hx.mp3"
-        },
-        {
-          "title": "Serbia in mourning after deadly explosion at weapons factory",
-          "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
-          "date": "Sun, 13 Dec 2026 04:38:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3"
-        },
-        {
-          "title": "The Happy Pod: Birthday wishes to our baby, from the world",
-          "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
-          "date": "Sat, 12 Dec 2026 12:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrh3n.mp3"
-        },
-        {
-          "title": "Are planned festive ceasefires in Ukraine just a gesture?",
-          "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
-          "date": "Sat, 12 Dec 2026 04:38:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psxjkv.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "Canada’s New Foreign Spy Agency",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3385519130.mp3",
+          "date": "Wed, 16 Dec 2026 17:28:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3385519130.mp3"
+        },
         {
           "title": "After Weeks of Silence, NASA Hears Back From Its Farthest Deep-Space Probe",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3065938991.mp3",
@@ -104,12 +109,6 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3",
           "date": "Mon, 07 Dec 2026 12:57:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3"
-        },
-        {
-          "title": "The World’s Largest Wildlife Crossing Opens in California",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3",
-          "date": "Fri, 04 Dec 2026 14:40:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3"
         }
       ]
     },
@@ -166,7 +165,8 @@
           "date": "Sun, 06 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prwkv8.mp3"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ft-bilingual",
@@ -174,51 +174,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
+          "title": "善用互联互通机制和离岸市场稳慎推进资本项目开放",
+          "link": "https://www.ftchinese.com/story/66dc287b-0f16-4039-99e4-56a7ff666888",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "杀害梁杰财的黑人青年应该被判死刑吗？",
+          "link": "https://www.ftchinese.com/story/805c7706-0373-4476-a573-272bd37f4368",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "纽约地铁命案会怎样影响美国留学？",
+          "link": "https://www.ftchinese.com/story/27cdc818-1bd2-41fe-915e-797bf1700bad",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？",
+          "link": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2027年的公关，要从被报道转向被喜欢",
+          "link": "https://www.ftchinese.com/story/cfbf354f-81b3-499f-8b88-02b3d2072ef5",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "展望中美关系：迈向大国功能型相互依赖",
+          "link": "https://www.ftchinese.com/story/38f49df7-0f38-46e8-ab56-b0b19169b26b",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中国企业“走出去”，舆情风险不可忽视",
+          "link": "https://www.ftchinese.com/story/5ffeb84b-bff7-4c57-acc9-242f088959ab",
+          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "二手车贷急跳水 易鑫全年利润料大跌",
           "link": "https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0",
           "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "逾万人走上伦敦街头： 拒绝暴力， 不再沉默！——亲历伦敦“与Jacky同行”和平悼念大游行",
-          "link": "https://www.ftchinese.com/story/6fc4fe37-7d48-4f88-bc76-b7493bfad7b2",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "梁杰财案会导致海外华人右转吗？",
-          "link": "https://www.ftchinese.com/story/47978dc8-934c-4187-8545-c65ee2732aac",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "COP31电气化承诺：并非听起来那么简单",
-          "link": "https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "复盘英伟达黄仁勋事件",
-          "link": "https://www.ftchinese.com/story/272a156c-3238-4917-81cb-9e90eb18b6e8",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "国产算力悄悄跨过盈亏平衡拐点",
-          "link": "https://www.ftchinese.com/story/f932afd8-5be8-42c2-8db0-ec3308940cb7",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "金嗓子盈利告急 收购电子商务公司自救",
-          "link": "https://www.ftchinese.com/story/d009f745-497f-4eca-85b3-7326522aa1b9",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "梁杰财事件伦敦游行之后，如何将万人动员转化为政治影响力？",
-          "link": "https://www.ftchinese.com/story/66c956cd-ca8b-4be3-be58-449e8b9caaee",
-          "date": "Mon, 14 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
