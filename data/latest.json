@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:30:51.012444+00:00",
+  "updated": "2026-12-18T05:51:26.494533+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,12 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US Congress defies Trump veto on Epstein files",
+          "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
+          "date": "Thu, 17 Dec 2026 16:55:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttq85.mp3"
+        },
         {
           "title": "UN peacekeepers killed by Israeli artillery in Syria",
           "link": "http://www.bbc.co.uk/programmes/p0ptp7xg",
@@ -48,12 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
           "date": "Mon, 14 Dec 2026 05:31:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3"
-        },
-        {
-          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
-          "link": "http://www.bbc.co.uk/programmes/p0psq520",
-          "date": "Sun, 13 Dec 2026 20:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psq4hx.mp3"
         }
       ]
     },
@@ -174,51 +174,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "善用互联互通机制和离岸市场稳慎推进资本项目开放",
-          "link": "https://www.ftchinese.com/story/66dc287b-0f16-4039-99e4-56a7ff666888",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "梁杰财遇害，讨回公道为什么这么难？",
+          "link": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "杀害梁杰财的黑人青年应该被判死刑吗？",
-          "link": "https://www.ftchinese.com/story/805c7706-0373-4476-a573-272bd37f4368",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "对话刘建华：窑火烧灼，泥土生长",
+          "link": "https://www.ftchinese.com/story/ed85de64-54fc-4dac-b5f3-e64d77906651",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "纽约地铁命案会怎样影响美国留学？",
-          "link": "https://www.ftchinese.com/story/27cdc818-1bd2-41fe-915e-797bf1700bad",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "金正恩外交策略：哄中、诱美、亲俄、反韩、敲日",
+          "link": "https://www.ftchinese.com/story/c960393b-ab32-4649-bc0d-1e5f4a0e35e8",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？",
-          "link": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "征伐与撤退：罗马帝国在苏格兰留下了什么？",
+          "link": "https://www.ftchinese.com/story/a68f36d9-7257-477f-8588-63c9054c7144",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "2027年的公关，要从被报道转向被喜欢",
-          "link": "https://www.ftchinese.com/story/cfbf354f-81b3-499f-8b88-02b3d2072ef5",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "首届卡塔尔四年展重新打捞季风与水域的记忆",
+          "link": "https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "展望中美关系：迈向大国功能型相互依赖",
-          "link": "https://www.ftchinese.com/story/38f49df7-0f38-46e8-ab56-b0b19169b26b",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "刘晓禹：音乐没有固定且完美的诠释方式",
+          "link": "https://www.ftchinese.com/story/8b6cf444-5dc8-4905-9c0d-28539149732c",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "中国企业“走出去”，舆情风险不可忽视",
-          "link": "https://www.ftchinese.com/story/5ffeb84b-bff7-4c57-acc9-242f088959ab",
-          "date": "Wed, 16 Dec 2026 16:00:00 GMT",
+          "title": "殡葬业的超额利润从何而来？",
+          "link": "https://www.ftchinese.com/story/b786b194-242f-41ab-8a2e-7c82f47d7330",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "二手车贷急跳水 易鑫全年利润料大跌",
-          "link": "https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0",
-          "date": "Tue, 15 Dec 2026 16:00:00 GMT",
+          "title": "从流量到信任：2026年全球传播的三个关键词",
+          "link": "https://www.ftchinese.com/story/c1bc95af-813a-4417-af2d-bcdf7748df25",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
