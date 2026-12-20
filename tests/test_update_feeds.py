@@ -45,6 +45,44 @@ class TestParseFeed(unittest.TestCase):
         self.assertEqual(items[0]["audio"], "https://audio.example/ep1.mp3")
 
 
+class CountingReader:
+    """记录实际读取字节数的只读流，用来证明「够用即停」。"""
+
+    def __init__(self, data: bytes):
+        import io
+        self._buf = io.BytesIO(data)
+        self.read_bytes = 0
+
+    def read(self, n: int = -1) -> bytes:
+        chunk = self._buf.read(n)
+        self.read_bytes += len(chunk)
+        return chunk
+
+
+class TestIncrementalParsing(unittest.TestCase):
+    def test_stops_reading_once_enough_items(self):
+        """回归：BBC Business Daily 的 RSS 约 2000 条 / 6 MB，海外 CI 读完整文件会超时。
+        解析器必须在凑够 MAX_ITEMS 条后停止读取，而不是把整个文件拉完。"""
+        padding = "x" * 120  # 模拟 BBC 每条 item 里很长的 description/summary
+        data = rss(*[f"{i}{padding}" for i in range(2000)])
+        reader = CountingReader(data)
+        items = uf.parse_feed(reader)
+        self.assertEqual(len(items), uf.MAX_ITEMS)
+        self.assertEqual([it["title"] for it in items], [f"T{i}{padding}" for i in range(uf.MAX_ITEMS)])
+        self.assertLess(reader.read_bytes, len(data) // 4,
+                        f"读取了 {reader.read_bytes}/{len(data)} 字节——未做到够用即停")
+
+    def test_skips_untitled_items_before_the_first_valid_one(self):
+        data = (
+            b"<rss><channel><title>ch</title>"
+            b"<item><link>https://e.example/no-title</link></item>"
+            + rss("1", "2") .replace(b"<rss><channel>", b"").replace(b"</channel></rss>", b"")
+            + b"</channel></rss>"
+        )
+        items = uf.parse_feed(data)
+        self.assertEqual([it["title"] for it in items], ["T1", "T2"])
+
+
 def old_data(*ids_with_items: tuple[str, int]) -> dict:
     return {
         "updated": "2026-10-29T00:00:00+00:00",

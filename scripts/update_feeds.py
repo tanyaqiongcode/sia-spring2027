@@ -7,9 +7,11 @@
 - 失败的源保留上次成功结果并标记 stale=True（供前端展示「展示上次成功结果」）；
 - 全部源失败时不写文件、以非零退出（CI 不提交，仓库保留上次数据）。"""
 import copy
+import io
 import json
 import ssl
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -41,36 +43,55 @@ FEEDS = [
 
 HEADERS = {"User-Agent": "sia-spring2027/1.0 (feed updater)"}
 MAX_ITEMS = 8
+FETCH_TIMEOUT = 60
+FETCH_ATTEMPTS = 3
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "latest.json"
 
 
-def parse_feed(data: bytes) -> List[dict]:
-    """解析 RSS/XML 字节流为条目列表（网络无关，便于单测）。"""
-    root = ET.fromstring(data)
+def parse_feed(stream) -> List[dict]:
+    """增量解析 RSS 为条目列表：凑够 MAX_ITEMS 条就停止读取（网络无关，便于单测）。
+
+    BBC 的 RSS 把全部历史节目塞在同一个文件里（Business Daily 约 2000 条、6 MB），
+    而本站只用前几条——整文件下载会让海外 CI runner 读超时，所以边读边解析、够用即断开。
+    stream 可传 bytes 或任意可 read() 的文件型对象。"""
+    if isinstance(stream, (bytes, bytearray)):
+        stream = io.BytesIO(stream)
     items = []
-    for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        if not title:
+    for _event, elem in ET.iterparse(stream, events=("end",)):
+        if elem.tag != "item":
             continue
-        enclosure = item.find("enclosure")
-        if enclosure is not None and link == "":
-            link = enclosure.get("url", "")
-        items.append({
-            "title": title,
-            "link": link,
-            "date": (item.findtext("pubDate") or "").strip(),
-            "audio": enclosure.get("url", "") if enclosure is not None else "",
-        })
+        title = (elem.findtext("title") or "").strip()
+        link = (elem.findtext("link") or "").strip()
+        enclosure = elem.find("enclosure")
+        if title:
+            if enclosure is not None and link == "":
+                link = enclosure.get("url", "")
+            items.append({
+                "title": title,
+                "link": link,
+                "date": (elem.findtext("pubDate") or "").strip(),
+                "audio": enclosure.get("url", "") if enclosure is not None else "",
+            })
+        elem.clear()
         if len(items) >= MAX_ITEMS:
             break
     return items
 
 
 def fetch_feed(feed) -> List[dict]:
-    req = urllib.request.Request(feed["url"], headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30, context=ssl.create_default_context()) as resp:
-        return parse_feed(resp.read())
+    """抓取并解析单个源；网络抖动时重试，仍失败则抛出（由调用方标记 stale）。"""
+    last: Optional[Exception] = None
+    for attempt in range(FETCH_ATTEMPTS):
+        try:
+            req = urllib.request.Request(feed["url"], headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT, context=ssl.create_default_context()) as resp:
+                return parse_feed(resp)
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+            if attempt < FETCH_ATTEMPTS - 1:
+                time.sleep(3 * (attempt + 1))
+    assert last is not None
+    raise last
 
 
 def merge(previous: Optional[dict], fresh: Dict[str, List[dict]]) -> dict:
