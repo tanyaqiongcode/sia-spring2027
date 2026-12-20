@@ -22,7 +22,8 @@ FEEDS = [
     {
         "id": "bbc-globalnews",
         "name": "BBC Global News Podcast",
-        "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
+        # 终点地址（零跳转）。旧 downloads.bbci.co.uk 地址要经三跳才到这里，海外 CI 会 301 超限。
+        "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
     },
     {
         "id": "cnn10",
@@ -32,7 +33,7 @@ FEEDS = [
     {
         "id": "bbc-bizdaily",
         "name": "BBC Business Daily",
-        "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
+        "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
     },
     {
         "id": "ft-bilingual",
@@ -94,6 +95,12 @@ def fetch_feed(feed) -> List[dict]:
     raise last
 
 
+def describe_error(exc: Exception) -> str:
+    """给失败日志补上重定向目标等线索，便于排查地域相关的 CDN 行为。"""
+    location = getattr(getattr(exc, "headers", None), "get", lambda *_a, **_k: None)("Location")
+    return f"{exc}" + (f" → Location: {location}" if location else "")
+
+
 def merge(previous: Optional[dict], fresh: Dict[str, List[dict]]) -> dict:
     """合并本次抓取结果与上次数据：成功的源用新数据，失败的源保留旧数据并标记 stale。"""
     old_feeds = (previous or {}).get("feeds", [])
@@ -148,7 +155,7 @@ def main() -> None:
             fresh[feed["id"]] = fetch_feed(feed)
             print(f"OK   {feed['name']}")
         except Exception as exc:  # noqa: BLE001
-            print(f"FAIL {feed['name']}: {exc}", file=sys.stderr)
+            print(f"FAIL {feed['name']}: {describe_error(exc)}", file=sys.stderr)
 
     if not fresh:
         print("all feeds failed; keeping last good data", file=sys.stderr)
