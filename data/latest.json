@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T17:37:41.414132+00:00",
-  "partial": true,
+  "updated": "2026-12-20T17:40:47.224308+00:00",
+  "partial": false,
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
-      "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
+      "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
         {
           "title": "Violent anti-government protests in Israel",
@@ -115,8 +115,20 @@
     {
       "id": "bbc-bizdaily",
       "name": "BBC Business Daily",
-      "url": "https://downloads.bbc.co.uk/podcasts/worldservice/bizdaily/rss.xml",
+      "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
+        {
+          "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gbd",
+          "date": "Thu, 17 Dec 2026 21:35:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptw8vy.mp3"
+        },
+        {
+          "title": "Power players - From Beijing to the NBA: Can Steph Curry Take China’s Li-Ning Global?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gmf",
+          "date": "Wed, 16 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptntv1.mp3"
+        },
         {
           "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
           "link": "http://www.bbc.co.uk/programmes/w3ct98t1",
@@ -152,21 +164,8 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct98t0",
           "date": "Tue, 08 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps39gk.mp3"
-        },
-        {
-          "title": "Follow the Money: Why are real Christmas trees so expensive?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8grx",
-          "date": "Mon, 07 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prxxxs.mp3"
-        },
-        {
-          "title": "The cult of the tech founder",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8ggw",
-          "date": "Sun, 06 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prwkv8.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "ft-bilingual",
