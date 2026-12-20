@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:35:51.571482+00:00",
+  "updated": "2026-12-20T17:37:41.414132+00:00",
   "partial": true,
   "feeds": [
     {
@@ -7,6 +7,36 @@
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Violent anti-government protests in Israel",
+          "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
+          "date": "Sun, 20 Dec 2026 04:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3"
+        },
+        {
+          "title": "The Happy Pod: The gingerbread man that ran away",
+          "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
+          "date": "Sat, 19 Dec 2026 12:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years",
+          "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
+          "date": "Sat, 19 Dec 2026 03:52:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3"
+        },
+        {
+          "title": "Japan to overhaul its defence and security",
+          "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
+          "date": "Fri, 18 Dec 2026 16:32:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3"
+        },
+        {
+          "title": "Intelligence failures not to blame for Bondi Beach shootings",
+          "link": "http://www.bbc.co.uk/programmes/p0ptxtrv",
+          "date": "Fri, 18 Dec 2026 06:10:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3"
+        },
         {
           "title": "US Congress defies Trump veto on Epstein files",
           "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
@@ -24,39 +54,8 @@
           "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
           "date": "Wed, 16 Dec 2026 16:11:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3"
-        },
-        {
-          "title": "G20 wraps but AI and Ukraine divisions remain",
-          "link": "http://www.bbc.co.uk/programmes/p0pth197",
-          "date": "Wed, 16 Dec 2026 05:44:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3"
-        },
-        {
-          "title": "Russia and Ukraine begin largest prisoner exchange",
-          "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
-          "date": "Tue, 15 Dec 2026 15:58:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3"
-        },
-        {
-          "title": "G20 summit overshadowed by Putin video call",
-          "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
-          "date": "Tue, 15 Dec 2026 06:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3"
-        },
-        {
-          "title": "Woman drugged and raped by husband speaks to BBC",
-          "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
-          "date": "Mon, 14 Dec 2026 16:41:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3"
-        },
-        {
-          "title": "World leaders gathering in Florida ahead of G20 summit",
-          "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
-          "date": "Mon, 14 Dec 2026 05:31:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "cnn10",
@@ -175,6 +174,24 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
+          "title": "海外绿色债券融资能走多远？",
+          "link": "https://www.ftchinese.com/story/632737ab-cc1c-43db-96d0-eecce4b180b4",
+          "date": "Sat, 19 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2026年，中国车企在欧洲不再只拼销量",
+          "link": "https://www.ftchinese.com/story/5f0a6e32-73c6-415b-af60-1e160f27e675",
+          "date": "Sat, 19 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "尊界刹车门，通报不是终点",
+          "link": "https://www.ftchinese.com/story/39126861-80cb-4b7a-8d2b-3894d4342670",
+          "date": "Sat, 19 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "亮晴控股易主，董事会迎新面孔",
           "link": "https://www.ftchinese.com/story/6217b1fd-59c6-4a20-a107-f205e042e8d6",
           "date": "Thu, 17 Dec 2026 16:00:00 GMT",
@@ -201,24 +218,6 @@
         {
           "title": "梁杰财遇害，讨回公道为什么这么难？",
           "link": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "金正恩外交策略：哄中、诱美、亲俄、反韩、敲日",
-          "link": "https://www.ftchinese.com/story/c960393b-ab32-4649-bc0d-1e5f4a0e35e8",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "征伐与撤退：罗马帝国在苏格兰留下了什么？",
-          "link": "https://www.ftchinese.com/story/a68f36d9-7257-477f-8588-63c9054c7144",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "刘晓禹：音乐没有固定且完美的诠释方式",
-          "link": "https://www.ftchinese.com/story/8b6cf444-5dc8-4905-9c0d-28539149732c",
           "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
