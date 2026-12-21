@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:40:47.224308+00:00",
+  "updated": "2026-12-21T06:12:44.117963+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Lebanon's PM pleads for unity after Hezbollah rally",
+          "link": "http://www.bbc.co.uk/programmes/p0pvbfqg",
+          "date": "Mon, 21 Dec 2026 05:22:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvbfpr.mp3"
+        },
+        {
+          "title": "The Global Story: Why the US is betting on a controversial cancer test",
+          "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
+          "date": "Sun, 20 Dec 2026 20:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3"
+        },
         {
           "title": "Violent anti-government protests in Israel",
           "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
           "date": "Thu, 17 Dec 2026 16:55:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttq85.mp3"
-        },
-        {
-          "title": "UN peacekeepers killed by Israeli artillery in Syria",
-          "link": "http://www.bbc.co.uk/programmes/p0ptp7xg",
-          "date": "Thu, 17 Dec 2026 05:50:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptp79h.mp3"
-        },
-        {
-          "title": "Hopes fade for Indian miners missing after blast",
-          "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
-          "date": "Wed, 16 Dec 2026 16:11:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3"
         }
       ]
     },
@@ -118,13 +118,19 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "What happened to Turkey's 4,000% returns?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8ggy",
+          "date": "Sun, 20 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1r78.mp3"
+        },
+        {
           "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gbd",
           "date": "Thu, 17 Dec 2026 21:35:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptw8vy.mp3"
         },
         {
-          "title": "Power players - From Beijing to the NBA: Can Steph Curry Take China’s Li-Ning Global?",
+          "title": "Power Players: From Beijing to the NBA: Can Steph Curry Take China’s Li-Ning Global?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmf",
           "date": "Wed, 16 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptntv1.mp3"
@@ -136,7 +142,7 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptf41x.mp3"
         },
         {
-          "title": "Follow the money: The gift cards we do not spend",
+          "title": "Follow the Money: The gift cards we do not spend",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gry",
           "date": "Mon, 14 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt619d.mp3"
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmd",
           "date": "Wed, 09 Dec 2026 23:13:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psdsvf.mp3"
-        },
-        {
-          "title": "Founders: How Caecilia Chu built YouTrip after 200 rejections",
-          "link": "http://www.bbc.co.uk/programmes/w3ct98t0",
-          "date": "Tue, 08 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps39gk.mp3"
         }
       ]
     },
@@ -172,6 +172,18 @@
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "当英国议会难以定义一只猫",
+          "link": "https://www.ftchinese.com/story/b548e154-2f0d-413b-ac58-a249aa19cc01",
+          "date": "Sun, 20 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "一周世界舆论聚焦：日本“无核三原则”与韩美关系的变迁",
+          "link": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9",
+          "date": "Sun, 20 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "海外绿色债券融资能走多远？",
           "link": "https://www.ftchinese.com/story/632737ab-cc1c-43db-96d0-eecce4b180b4",
@@ -191,6 +203,12 @@
           "audio": ""
         },
         {
+          "title": "梁杰财遇害，讨回公道为什么这么难？",
+          "link": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "亮晴控股易主，董事会迎新面孔",
           "link": "https://www.ftchinese.com/story/6217b1fd-59c6-4a20-a107-f205e042e8d6",
           "date": "Thu, 17 Dec 2026 16:00:00 GMT",
@@ -199,24 +217,6 @@
         {
           "title": "首届卡塔尔四年展重新打捞季风与水域的记忆",
           "link": "https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "收入骤降，亿航智能寻求多元化突围",
-          "link": "https://www.ftchinese.com/story/bb64b3d9-c8c7-4400-993c-10cc3cbc1aa8",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "对话刘建华：窑火烧灼，泥土生长",
-          "link": "https://www.ftchinese.com/story/ed85de64-54fc-4dac-b5f3-e64d77906651",
-          "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "梁杰财遇害，讨回公道为什么这么难？",
-          "link": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01",
           "date": "Thu, 17 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
