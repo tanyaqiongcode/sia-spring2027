@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:59:04.140033+00:00",
+  "updated": "2026-12-23T06:28:20.362514+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Clint Eastwood dies aged 96",
+          "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
+          "date": "Wed, 23 Dec 2026 06:07:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3"
+        },
+        {
+          "title": "US Congress passes export controls on AI chips",
+          "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
+          "date": "Tue, 22 Dec 2026 17:29:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3"
+        },
         {
           "title": "Interim head chosen to lead United Nations",
           "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
           "date": "Sat, 19 Dec 2026 12:00:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3"
-        },
-        {
-          "title": "Luigi Mangione sentenced to 35 years",
-          "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
-          "date": "Sat, 19 Dec 2026 03:52:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3"
-        },
-        {
-          "title": "Japan to overhaul its defence and security",
-          "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
-          "date": "Fri, 18 Dec 2026 16:32:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3"
         }
       ]
     },
@@ -118,13 +118,19 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "Founders: Could AI companies become more powerful than governments?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct98t2",
+          "date": "Tue, 22 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvp2jx.mp3"
+        },
+        {
           "title": "Follow the Money: Perfume - what are you really paying for?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8grz",
           "date": "Mon, 21 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvgn05.mp3"
         },
         {
-          "title": "What happened to Turkey's 4,000% returns?",
+          "title": "Turkey's investment scandal: Where's the money?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggy",
           "date": "Sun, 20 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1r78.mp3"
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8ggx",
           "date": "Sun, 13 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pssj3b.mp3"
-        },
-        {
-          "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gbc",
-          "date": "Fri, 11 Dec 2026 00:01:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psk8ty.mp3"
         }
       ]
     },
@@ -173,14 +173,38 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "中国AI产业2026：繁荣的需求与受限的供给",
-          "link": "https://www.ftchinese.com/story/2f25d456-bb85-4f04-8a4a-4af8e2413753",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "title": "沪上阿姨大股东延长禁售期 故技重施能否再振股价？",
+          "link": "https://www.ftchinese.com/story/a45a66c0-ec27-499d-9c8b-497215a190e6",
+          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "破解东南亚用电困局：中国新能源汽车产业链如何以绿电重塑出海韧性？",
+          "link": "https://www.ftchinese.com/story/f5070e9b-a74b-42a0-8f24-2d3779ca4e2f",
+          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "当机器人开始拥有制服人类的能力",
+          "link": "https://www.ftchinese.com/story/53d61438-f080-4138-b275-37a4e096102f",
+          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2027年投资展望：当韧性面临考验",
+          "link": "https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc",
+          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
           "title": "中餐申遗之后，读懂一张中国餐桌",
           "link": "https://www.ftchinese.com/story/5fc5dc1b-2800-4b75-87ab-395bf6f86017",
+          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中国AI产业2026：繁荣的需求与受限的供给",
+          "link": "https://www.ftchinese.com/story/2f25d456-bb85-4f04-8a4a-4af8e2413753",
           "date": "Mon, 21 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
@@ -194,30 +218,6 @@
           "title": "畅销童书，真的值得给孩子买吗？",
           "link": "https://www.ftchinese.com/story/718d4208-99b5-4126-af3b-a16889414007",
           "date": "Mon, 21 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "150英镑的账单：BBC新方案与公共媒体的筹资难题",
-          "link": "https://www.ftchinese.com/story/c8876708-2cbf-483d-bf5f-241906bb58c8",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "屈臣氏拟赴港上市 185年老字号走向资本市场",
-          "link": "https://www.ftchinese.com/story/261c4116-63c5-44eb-a803-b029dd3566e0",
-          "date": "Sun, 20 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "当英国议会难以定义一只猫",
-          "link": "https://www.ftchinese.com/story/b548e154-2f0d-413b-ac58-a249aa19cc01",
-          "date": "Sun, 20 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "一周世界舆论聚焦：日本“无核三原则”与韩美关系的变迁",
-          "link": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9",
-          "date": "Sun, 20 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
