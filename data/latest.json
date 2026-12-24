@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:28:20.362514+00:00",
+  "updated": "2026-12-24T06:38:57.903477+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Ukraine-Russia Christmas ceasefire begins",
+          "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
+          "date": "Thu, 24 Dec 2026 05:43:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3"
+        },
+        {
+          "title": "Hezbollah attempts to shut down Lebanon's capital",
+          "link": "http://www.bbc.co.uk/programmes/p0pvtzzg",
+          "date": "Wed, 23 Dec 2026 15:03:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3"
+        },
         {
           "title": "Clint Eastwood dies aged 96",
           "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
           "date": "Sun, 20 Dec 2026 20:00:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3"
-        },
-        {
-          "title": "Violent anti-government protests in Israel",
-          "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
-          "date": "Sun, 20 Dec 2026 04:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3"
-        },
-        {
-          "title": "The Happy Pod: The gingerbread man that ran away",
-          "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
-          "date": "Sat, 19 Dec 2026 12:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3"
         }
       ]
     },
@@ -118,6 +118,12 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "Power Players: The biggest business stories of 2026",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gmg",
+          "date": "Wed, 23 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvh8my.mp3"
+        },
+        {
           "title": "Founders: Could AI companies become more powerful than governments?",
           "link": "http://www.bbc.co.uk/programmes/w3ct98t2",
           "date": "Tue, 22 Dec 2026 21:30:00 +0000",
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8gry",
           "date": "Mon, 14 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt619d.mp3"
-        },
-        {
-          "title": "Can China win the AI race without advanced chips?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8ggx",
-          "date": "Sun, 13 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pssj3b.mp3"
         }
       ]
     },
@@ -172,6 +172,42 @@
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "先购恒大再并雅生活 太盟物管王国的野望",
+          "link": "https://www.ftchinese.com/story/d5de2f82-447d-48d7-aac7-c7755740f5ee",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "俄乌战争是否会真正终结冷战？",
+          "link": "https://www.ftchinese.com/story/5052e505-67c6-45e5-985f-ae5578ae6e65",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "特朗普中期选举受挫，欧洲为何仍难松一口气？",
+          "link": "https://www.ftchinese.com/story/8ca90a1e-f406-42c0-aa85-f4001d4d0e38",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中国、智利和比利时：公海条约总部之争升温",
+          "link": "https://www.ftchinese.com/story/232fb7c3-0207-4226-a62f-034c8771af17",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "短期调整不改黄金需求的长期支撑",
+          "link": "https://www.ftchinese.com/story/663bc588-53a7-4c0d-86e3-15413dba38f9",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2027年投资展望：当韧性面临考验",
+          "link": "https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc",
+          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "沪上阿姨大股东延长禁售期 故技重施能否再振股价？",
           "link": "https://www.ftchinese.com/story/a45a66c0-ec27-499d-9c8b-497215a190e6",
@@ -182,42 +218,6 @@
           "title": "破解东南亚用电困局：中国新能源汽车产业链如何以绿电重塑出海韧性？",
           "link": "https://www.ftchinese.com/story/f5070e9b-a74b-42a0-8f24-2d3779ca4e2f",
           "date": "Tue, 22 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "当机器人开始拥有制服人类的能力",
-          "link": "https://www.ftchinese.com/story/53d61438-f080-4138-b275-37a4e096102f",
-          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2027年投资展望：当韧性面临考验",
-          "link": "https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc",
-          "date": "Tue, 22 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中餐申遗之后，读懂一张中国餐桌",
-          "link": "https://www.ftchinese.com/story/5fc5dc1b-2800-4b75-87ab-395bf6f86017",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中国AI产业2026：繁荣的需求与受限的供给",
-          "link": "https://www.ftchinese.com/story/2f25d456-bb85-4f04-8a4a-4af8e2413753",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "乘坐AI",
-          "link": "https://www.ftchinese.com/story/e485e5be-bdb1-483b-9ff3-c3076caec16f",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "畅销童书，真的值得给孩子买吗？",
-          "link": "https://www.ftchinese.com/story/718d4208-99b5-4126-af3b-a16889414007",
-          "date": "Mon, 21 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
