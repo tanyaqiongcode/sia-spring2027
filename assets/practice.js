@@ -71,10 +71,12 @@
     return bytes >= 1048576 ? (bytes / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(bytes / 1024)) + " KB";
   }
 
-  function todayKey() {
-    var d = new Date();
+  // 本地日期（不用 toISOString：那是 UTC，北京时间 0–8 点会显示成前一天）
+  function dayKey(ts) {
+    var d = new Date(ts);
     return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   }
+  function todayKey() { return dayKey(Date.now()); }
 
   function readJSON(key, fallback) {
     try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch (e) { return fallback; }
@@ -529,13 +531,18 @@
     $("#onext").addEventListener("click", function () { $("#obtn-once").click(); });
   }
 
-  /* ================= ③ 私有音频源（GitHub 私有仓库 → 本机音频库） ================= */
+  /* ================= ③ 私有源（GitHub 私有仓库 → 本机音频库 / 私有资料清单） ================= */
   if ($("#source-pull")) {
     var CFG_KEY = "sia-audio-source";
+    var DOCS_KEY = "sia-private-docs";
     var cfg = readJSON(CFG_KEY, {});
     var srcRepo = $("#source-repo"), srcToken = $("#source-token"), srcStatus = $("#source-status");
     if (cfg.repo) srcRepo.value = cfg.repo;
     if (cfg.token) srcToken.value = cfg.token;
+
+    var AUDIO_RE = /\.(mp3|m4a|wav|ogg|aac|flac)$/i;
+    function fileName(path) { return path.split("/").pop(); }
+    function safeName(name) { return (name || "file").replace(/[\\/:*?"<>|]/g, "_"); }
 
     function ghJson(url, token) {
       return fetch(url, {
@@ -545,19 +552,88 @@
         return r.json();
       });
     }
+    function b64ToBytes(b64) {
+      var bin = atob((b64 || "").replace(/\s/g, ""));
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes;
+    }
     function ghBlobB64(repo, sha, token) {
       // git/blobs 走 git 数据层，不受 contents 缓存影响；返回二进制
       return ghJson("https://api.github.com/repos/" + repo + "/git/blobs/" + sha, token)
-        .then(function (j) {
-          var bin = atob((j.content || "").replace(/\s/g, ""));
-          var bytes = new Uint8Array(bin.length);
-          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-          return bytes;
-        });
+        .then(function (j) { return b64ToBytes(j.content); });
+    }
+    function ghBlobRaw(repo, sha, token) {
+      // 资料下载：优先取原始二进制（大文件不必解码）；若服务端仍返回 JSON 则回退 base64
+      return fetch("https://api.github.com/repos/" + repo + "/git/blobs/" + sha, {
+        headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github.raw+json" },
+      }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        var isJson = /json/i.test(r.headers.get("content-type") || "");
+        return r.blob().then(function (b) { return isJson ? b.text() : b; });
+      }).then(function (res) {
+        if (typeof res !== "string") return res;
+        return new Blob([b64ToBytes(JSON.parse(res).content)]);
+      });
     }
     function saveCfg() {
       writeJSON(CFG_KEY, { repo: srcRepo.value.trim(), token: srcToken.value.trim() });
     }
+
+    /* ----- 私有资料清单（PDF 等）：只列清单、按需下载，不占用本机音频库 ----- */
+    function renderDocs() {
+      var box = $("#docs-list"), status = $("#docs-status");
+      if (!box || !status) return;
+      var data = readJSON(DOCS_KEY, null);
+      var items = (data && data.items) || [];
+      box.textContent = "";
+      status.textContent = items.length
+        ? (data.repo || "") + " · " + items.length + " 份 · 清单更新于 " + (data.updated || "")
+        : "尚未同步——点上方「同步到本机音频库」后，这里会列出仓库里的 PDF 等资料";
+      items.slice().sort(function (a, b) { return a.path < b.path ? -1 : a.path > b.path ? 1 : 0; }).forEach(function (f) {
+        var row = document.createElement("div");
+        row.className = "lib-row";
+        var name = document.createElement("span");
+        name.className = "lib-name";
+        name.textContent = f.path;
+        name.title = f.path;
+        var meta = document.createElement("span");
+        meta.className = "lib-meta";
+        meta.textContent = fmtSize(f.size);
+        var btn = document.createElement("button");
+        btn.textContent = "⬇ 下载";
+        btn.addEventListener("click", function () { downloadDoc(f, btn); });
+        row.appendChild(name);
+        row.appendChild(meta);
+        row.appendChild(btn);
+        box.appendChild(row);
+      });
+    }
+    function downloadDoc(f, btn) {
+      var repo = srcRepo.value.trim(), token = srcToken.value.trim();
+      if (!repo || !token) { alert("请先在上方填写仓库名与 token。"); return; }
+      var old = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "下载中…";
+      $("#docs-status").textContent = "正在下载 " + f.path + " …";
+      ghBlobRaw(repo, f.sha, token).then(function (blob) {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = safeName(fileName(f.path));
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+        $("#docs-status").textContent = "✅ 已下载 " + f.path;
+      }).catch(function (e) {
+        $("#docs-status").textContent = "❌ 下载失败：" + (e && e.message ? e.message : e);
+      }).then(function () {
+        btn.disabled = false;
+        btn.textContent = old;
+      });
+    }
+    renderDocs();
 
     $("#source-pull").addEventListener("click", function () {
       var repo = srcRepo.value.trim(), token = srcToken.value.trim();
@@ -567,25 +643,29 @@
       // git/trees 一次拿全部 blob（path+sha+size），无需 manifest、无 contents 缓存问题
       ghJson("https://api.github.com/repos/" + repo + "/git/trees/main?recursive=1", token)
         .then(function (j) {
-          var files = (j.tree || []).filter(function (t) {
-            return t.type === "blob" && /\.mp3$/i.test(t.path) && typeof t.size === "number";
+          var blobs = (j.tree || []).filter(function (t) {
+            return t.type === "blob" && typeof t.size === "number" && t.path !== "manifest.json";
           });
+          var files = blobs.filter(function (t) { return AUDIO_RE.test(t.path); });
+          var docs = blobs.filter(function (t) { return !AUDIO_RE.test(t.path); })
+            .map(function (t) { return { path: t.path, size: t.size, sha: t.sha }; });
+          writeJSON(DOCS_KEY, { repo: repo, updated: todayKey(), items: docs });
+          renderDocs();
           return libAll().then(function (rows) {
             var have = {};
             rows.forEach(function (r) { have[r.id] = true; });
             var todo = files.filter(function (f) {
-              var name = f.path.split("/").pop();
-              return !(name + " · " + f.size in have);
+              return !(fileName(f.path) + " · " + f.size in have);
             });
             var done = 0, failed = 0;
-            srcStatus.textContent = "待同步 " + todo.length + " / 共 " + files.length + " 个";
-            if (!todo.length) { srcStatus.textContent = "✅ 本机库已是最新（" + files.length + " 个）"; return null; }
+            var docNote = docs.length ? "；另有 " + docs.length + " 份资料见下方清单" : "";
+            srcStatus.textContent = "待同步 " + todo.length + " / 共 " + files.length + " 个音频";
+            if (!todo.length) { srcStatus.textContent = "✅ 本机库已是最新（" + files.length + " 个音频）" + docNote; return null; }
             var chain = Promise.resolve();
             todo.forEach(function (f) {
               chain = chain.then(function () {
                 return ghBlobB64(repo, f.sha, token).then(function (bytes) {
-                  var name = f.path.split("/").pop();
-                  return libSave(new File([new Blob([bytes])], name, { type: "audio/mpeg" }));
+                  return libSave(new File([new Blob([bytes])], fileName(f.path), { type: "audio/mpeg" }));
                 }).then(function () {
                   done++;
                   srcStatus.textContent = "同步中 " + done + "/" + todo.length + (failed ? "（失败 " + failed + "）" : "");
@@ -600,7 +680,7 @@
             return chain.then(function () {
               srcStatus.textContent = failed
                 ? "⚠️ 完成，" + done + " 成功 / " + failed + " 失败——点「↻ 刷新列表」查看"
-                : "✅ 全部同步完成：" + done + " 个音频已进入本机音频库";
+                : "✅ 全部同步完成：" + done + " 个音频已进入本机音频库" + docNote;
               if (hooks.libRender) hooks.libRender();
             });
           });
@@ -633,7 +713,7 @@
           name.textContent = rec.name;
           var meta = document.createElement("span");
           meta.className = "lib-meta";
-          meta.textContent = fmtSize(rec.size || 0) + " · " + new Date(rec.added || Date.now()).toISOString().slice(0, 10);
+          meta.textContent = fmtSize(rec.size || 0) + " · " + dayKey(rec.added || Date.now());
           var bDict = document.createElement("button");
           bDict.textContent = "→ 听写台";
           bDict.addEventListener("click", function () { libLoad(rec.id, "dict"); });
