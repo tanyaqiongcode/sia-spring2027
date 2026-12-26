@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:53:34.309014+00:00",
+  "updated": "2026-12-26T06:33:06.001602+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Explosions in Kyiv as ceasefire ends",
+          "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
+          "date": "Sat, 26 Dec 2026 04:27:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3"
+        },
+        {
+          "title": "The Happy Pod: The best stories of 2026",
+          "link": "http://www.bbc.co.uk/programmes/p0pvm25h",
+          "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvlz7b.mp3"
+        },
         {
           "title": "Netherlands bans Meta smart glasses",
           "link": "http://www.bbc.co.uk/programmes/p0pw246q",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
           "date": "Tue, 22 Dec 2026 17:29:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3"
-        },
-        {
-          "title": "Interim head chosen to lead United Nations",
-          "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
-          "date": "Tue, 22 Dec 2026 05:40:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvjqpd.mp3"
-        },
-        {
-          "title": "European team join investigation of Serbia weapons blast",
-          "link": "http://www.bbc.co.uk/programmes/p0pvgb5v",
-          "date": "Mon, 21 Dec 2026 16:51:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvg7xb.mp3"
         }
       ]
     },
@@ -173,14 +173,20 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "2026年中国时政大事盘点",
-          "link": "https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291",
+          "title": "上海出租车新政：行政垄断旧管制体系的复归",
+          "link": "https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e",
           "date": "Thu, 24 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
           "title": "纽约的环保雄心与普通业主的生存账单",
           "link": "https://www.ftchinese.com/story/bbd9e40c-5ab2-424b-bb40-19b3442d5061",
+          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2026年中国时政大事盘点",
+          "link": "https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291",
           "date": "Thu, 24 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
@@ -211,12 +217,6 @@
         {
           "title": "艾迪·马丁内斯：他画出了怎样的“纯过日子”？",
           "link": "https://www.ftchinese.com/story/907da7ae-617b-45fc-ad68-8e533c670849",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "《峡湾》：欧洲反对欧洲",
-          "link": "https://www.ftchinese.com/story/fc628cbf-896c-454d-8fb2-042a581d3b07",
           "date": "Thu, 24 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
