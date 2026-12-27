@@ -590,19 +590,16 @@
         return r.json();
       });
     }
+    var PART_RE = /^(.*)\.part(\d{2,3})$/;
+    function typeFor(path) { return AUDIO_RE.test(path) ? mimeFor(path) : "application/octet-stream"; }
     function b64ToBytes(b64) {
       var bin = atob((b64 || "").replace(/\s/g, ""));
       var bytes = new Uint8Array(bin.length);
       for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
       return bytes;
     }
-    function ghBlobB64(repo, sha, token) {
-      // git/blobs 走 git 数据层，不受 contents 缓存影响；返回二进制
-      return ghJson("https://api.github.com/repos/" + repo + "/git/blobs/" + sha, token)
-        .then(function (j) { return b64ToBytes(j.content); });
-    }
     function ghBlobRaw(repo, sha, token) {
-      // 资料下载：优先取原始二进制（大文件不必解码）；若服务端仍返回 JSON 则回退 base64
+      // 取原始二进制（比 base64 少 1/4 流量）；若服务端仍返回 JSON 则回退 base64 解码
       return fetch("https://api.github.com/repos/" + repo + "/git/blobs/" + sha, {
         headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github.raw+json" },
       }).then(function (r) {
@@ -613,6 +610,59 @@
         if (typeof res !== "string") return res;
         return new Blob([b64ToBytes(JSON.parse(res).content)]);
       });
+    }
+    function retry(fn, times) {
+      return fn().catch(function (e) {
+        if (times <= 0) throw e;
+        return new Promise(function (r) { setTimeout(r, 1500); }).then(function () { return retry(fn, times - 1); });
+      });
+    }
+    /* 取一个逻辑文件：逐片下载后拼接。
+       仓库里超过 16 MB 的文件是切片存放的（xxx.part01、.part02…）：浏览器经 api.github.com 取大响应时
+       HTTP/2 流约 60 秒会被掐断，按片取每片十几秒就完成，单片失败也只需重传那一小片。 */
+    function ghFile(repo, f, token, onPart) {
+      var blobs = [];
+      var chain = Promise.resolve();
+      f.parts.forEach(function (p, i) {
+        chain = chain.then(function () {
+          return retry(function () { return ghBlobRaw(repo, p.sha, token); }, 2).then(function (b) {
+            if (b.size !== p.size) throw new Error("第 " + (i + 1) + " 片大小不符（" + b.size + "≠" + p.size + "）");
+            blobs.push(b);
+            if (onPart) onPart(i + 1, f.parts.length);
+          });
+        });
+      });
+      return chain.then(function () {
+        var blob = new Blob(blobs, { type: typeFor(f.path) });
+        if (blob.size !== f.size) throw new Error("总大小不符（" + blob.size + "≠" + f.size + "）");
+        return blob;
+      });
+    }
+    /* 把 git/trees 的条目整理成逻辑文件：分片合并回原文件，序列不完整（上传到一半）的跳过 */
+    function collectFiles(blobs) {
+      var singles = [], groups = {};
+      blobs.forEach(function (t) {
+        var m = PART_RE.exec(t.path);
+        if (!m) { singles.push(t); return; }
+        (groups[m[1]] = groups[m[1]] || {})[parseInt(m[2], 10)] = { sha: t.sha, size: t.size };
+      });
+      var joined = {};
+      var files = [];
+      Object.keys(groups).forEach(function (base) {
+        var g = groups[base], parts = [], n = 1;
+        while (g[n]) { parts.push(g[n]); n++; }
+        if (Object.keys(g).length !== n - 1) { console.warn("分片不完整，已跳过:", base); return; }
+        joined[base] = true;
+        files.push({
+          path: base, parts: parts,
+          size: parts.reduce(function (s, p) { return s + p.size; }, 0),
+        });
+      });
+      singles.forEach(function (t) {
+        if (joined[t.path]) return;    // 同一路径既有整体旧文件又有完整分片时，以分片为准
+        files.push({ path: t.path, size: t.size, parts: [{ sha: t.sha, size: t.size }] });
+      });
+      return files;
     }
     function saveCfg() {
       writeJSON(CFG_KEY, { repo: srcRepo.value.trim(), token: srcToken.value.trim() });
@@ -654,7 +704,9 @@
       btn.disabled = true;
       btn.textContent = "下载中…";
       $("#docs-status").textContent = "正在下载 " + f.path + " …";
-      ghBlobRaw(repo, f.sha, token).then(function (blob) {
+      ghFile(repo, f, token, function (i, n) {
+        if (n > 1) $("#docs-status").textContent = "正在下载 " + f.path + "（第 " + i + "/" + n + " 片）…";
+      }).then(function (blob) {
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
@@ -684,9 +736,9 @@
           var blobs = (j.tree || []).filter(function (t) {
             return t.type === "blob" && typeof t.size === "number" && t.path !== "manifest.json";
           });
-          var files = blobs.filter(function (t) { return AUDIO_RE.test(t.path); });
-          var docs = blobs.filter(function (t) { return !AUDIO_RE.test(t.path); })
-            .map(function (t) { return { path: t.path, size: t.size, sha: t.sha }; });
+          var all = collectFiles(blobs);
+          var files = all.filter(function (f) { return AUDIO_RE.test(f.path); });
+          var docs = all.filter(function (f) { return !AUDIO_RE.test(f.path); });
           writeJSON(DOCS_KEY, { repo: repo, updated: todayKey(), items: docs });
           renderDocs();
           return libAll().then(function (rows) {
@@ -702,8 +754,10 @@
             var chain = Promise.resolve();
             todo.forEach(function (f) {
               chain = chain.then(function () {
-                return ghBlobB64(repo, f.sha, token).then(function (bytes) {
-                  return libSave(new File([new Blob([bytes])], fileName(f.path), { type: mimeFor(f.path) }));
+                return ghFile(repo, f, token, function (i, n) {
+                  if (n > 1) srcStatus.textContent = "同步 " + fileName(f.path) + "（第 " + i + "/" + n + " 片）";
+                }).then(function (blob) {
+                  return libSave(new File([blob], fileName(f.path), { type: mimeFor(f.path) }));
                 }).then(function () {
                   done++;
                   srcStatus.textContent = "同步中 " + done + "/" + todo.length + (failed ? "（失败 " + failed + "）" : "");
