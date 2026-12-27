@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:33:06.001602+00:00",
+  "updated": "2026-12-27T06:25:57.314628+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,12 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Cuban president vows not to surrender to US aggression",
+          "link": "http://www.bbc.co.uk/programmes/p0pw8f8y",
+          "date": "Sun, 27 Dec 2026 04:56:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw8f4p.mp3"
+        },
         {
           "title": "Explosions in Kyiv as ceasefire ends",
           "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
@@ -48,12 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
           "date": "Wed, 23 Dec 2026 06:07:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3"
-        },
-        {
-          "title": "US Congress passes export controls on AI chips",
-          "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
-          "date": "Tue, 22 Dec 2026 17:29:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3"
         }
       ]
     },
