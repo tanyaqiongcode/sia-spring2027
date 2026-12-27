@@ -9,61 +9,99 @@
   var SIA = window.SIA || {};
   var hooks = {};          // 供本机音频库回调：hooks.dictLoad / hooks.oralLoad / hooks.dictFile / hooks.oralFile
 
-  /* ---------- 本机音频库（IndexedDB）：音频不出本机、不进公开仓库 ---------- */
+  /* ---------- 本机音频库（IndexedDB）：音频不出本机、不进公开仓库 ----------
+     v2 起分两个仓：clips 存音频本体，meta 只存名称/大小/日期——
+     列表与同步去重都只读 meta，不必把上百个音频（上 GB）整批读进内存。 */
   function idbOpen() {
     return new Promise(function (resolve, reject) {
-      var req = indexedDB.open("sia-audio", 1);
+      var req = indexedDB.open("sia-audio", 2);
       req.onupgradeneeded = function () {
-        if (!req.result.objectStoreNames.contains("clips")) {
-          req.result.createObjectStore("clips", { keyPath: "id" });
+        var db = req.result;
+        if (!db.objectStoreNames.contains("clips")) {
+          db.createObjectStore("clips", { keyPath: "id" });
+        }
+        if (!db.objectStoreNames.contains("meta")) {
+          var meta = db.createObjectStore("meta", { keyPath: "id" });
+          // 从 v1 升级：给已有音频补一份元数据。必须用打开请求自带的升级事务——
+          // 升级期间 db.transaction() 的作用域若不含全部仓会抛异常、导致整个升级中止
+          req.transaction.objectStore("clips").openCursor().onsuccess = function (e) {
+            var cursor = e.target.result;
+            if (!cursor) return;
+            meta.put(libMeta(cursor.value));
+            cursor.continue();
+          };
         }
       };
-      req.onsuccess = function () { resolve(req.result); };
+      var gaveUp = false;
+      req.onsuccess = function () {
+        req.result.onversionchange = function () { this.close(); };   // 别的标签页要升级库时主动让路
+        if (gaveUp) { req.result.close(); return; }
+        resolve(req.result);
+      };
       req.onerror = function () { reject(req.error); };
+      req.onblocked = function () {
+        // 另一个标签页正占着旧版本且没让路：不干等，直接提示
+        gaveUp = true;
+        reject(new Error("本机音频库被另一个打开的训练台标签页占用——请关闭或刷新那个标签页再试"));
+      };
     });
   }
-  function idbStore(db, mode) { return db.transaction("clips", mode).objectStore("clips"); }
+  function idbStore(db, name, mode) { return db.transaction(name, mode).objectStore(name); }
+  // 按扩展名推断音频类型：m4a/aac 若标成 audio/mpeg，Safari 等浏览器会拒绝播放
+  var MIME = { mp3: "audio/mpeg", m4a: "audio/mp4", mp4: "video/mp4", wav: "audio/wav", ogg: "audio/ogg", aac: "audio/aac", flac: "audio/flac" };
+  function mimeFor(name) {
+    var m = /\.([a-z0-9]+)$/i.exec(name || "");
+    return (m && MIME[m[1].toLowerCase()]) || "audio/mpeg";
+  }
+  function libMeta(rec) { return { id: rec.id, name: rec.name, size: rec.size, type: rec.type, added: rec.added }; }
   function libSave(file) {
     return idbOpen().then(function (db) {
       return new Promise(function (resolve, reject) {
-        var store = idbStore(db, "readwrite");
-        store.put({
+        var tx = db.transaction(["clips", "meta"], "readwrite");
+        var rec = {
           id: file.name + " · " + file.size,
           name: file.name,
           size: file.size,
-          type: file.type || "audio/mpeg",
+          type: file.type || mimeFor(file.name),
           added: Date.now(),
           blob: file,
-        });
-        store.transaction.oncomplete = function () { db.close(); resolve(); };
-        store.transaction.onerror = function () { db.close(); reject(store.transaction.error); };
+        };
+        tx.objectStore("clips").put(rec);
+        tx.objectStore("meta").put(libMeta(rec));
+        tx.oncomplete = function () { db.close(); resolve(); };
+        tx.onerror = function () { db.close(); reject(tx.error); };
+        tx.onabort = function () { db.close(); reject(tx.error || new Error("写入被中止（可能是浏览器存储空间不足）")); };
       });
     });
   }
   function libAll() {
+    // 只返回元数据（不含音频本体）
     return idbOpen().then(function (db) {
-      return new Promise(function (resolve) {
-        var req = idbStore(db, "readonly").getAll();
+      return new Promise(function (resolve, reject) {
+        var req = idbStore(db, "meta", "readonly").getAll();
         req.onsuccess = function () { db.close(); resolve(req.result || []); };
-        req.onerror = function () { db.close(); resolve([]); };
+        req.onerror = function () { db.close(); reject(req.error); };
       });
     });
   }
   function libGet(id) {
     return idbOpen().then(function (db) {
-      return new Promise(function (resolve) {
-        var req = idbStore(db, "readonly").get(id);
-        req.onsuccess = function () { db.close(); resolve(req.result); };
-        req.onerror = function () { db.close(); resolve(null); };
+      return new Promise(function (resolve, reject) {
+        var req = idbStore(db, "clips", "readonly").get(id);
+        req.onsuccess = function () { db.close(); resolve(req.result || null); };
+        req.onerror = function () { db.close(); reject(req.error); };
       });
     });
   }
   function libDelete(id) {
     return idbOpen().then(function (db) {
-      return new Promise(function (resolve) {
-        var req = idbStore(db, "readwrite").delete(id);
-        req.onsuccess = function () { db.close(); resolve(); };
-        req.onerror = function () { db.close(); resolve(); };
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(["clips", "meta"], "readwrite");
+        tx.objectStore("clips").delete(id);
+        tx.objectStore("meta").delete(id);
+        tx.oncomplete = function () { db.close(); resolve(); };
+        tx.onerror = function () { db.close(); reject(tx.error); };
+        tx.onabort = function () { db.close(); reject(tx.error); };
       });
     });
   }
@@ -665,7 +703,7 @@
             todo.forEach(function (f) {
               chain = chain.then(function () {
                 return ghBlobB64(repo, f.sha, token).then(function (bytes) {
-                  return libSave(new File([new Blob([bytes])], fileName(f.path), { type: "audio/mpeg" }));
+                  return libSave(new File([new Blob([bytes])], fileName(f.path), { type: mimeFor(f.path) }));
                 }).then(function () {
                   done++;
                   srcStatus.textContent = "同步中 " + done + "/" + todo.length + (failed ? "（失败 " + failed + "）" : "");
@@ -693,18 +731,31 @@
 
   /* ================= ④ 本机音频库管理 ================= */
   if ($("#lib-list")) {
+    var libFilter = $("#lib-filter");
     function libRender() {
       libAll().then(function (rows) {
         var box = $("#lib-list");
         box.textContent = "";
+        var raw = libFilter ? libFilter.value.trim() : "";
+        var q = raw.toLowerCase();
+        var total = rows.length;
+        if (q) {
+          rows = rows.filter(function (r) { return String(r.name || "").toLowerCase().indexOf(q) !== -1; });
+        }
         if (!rows.length) {
           var empty = document.createElement("p");
           empty.className = "small";
-          empty.textContent = "还没有保存的音频——把音频拖入上方任一工作台后，点「💾 存入本机音频库」。";
+          empty.textContent = q
+            ? "没有名称含「" + raw + "」的音频（本机库共 " + total + " 个）。"
+            : "还没有保存的音频——把音频拖入上方任一工作台后点「💾 存入本机音频库」，或用「☁️ 私有源」同步。";
           box.appendChild(empty);
           return;
         }
-        rows.sort(function (a, b) { return (b.added || 0) - (a.added || 0); });
+        rows.sort(function (a, b) { return String(a.name || "").localeCompare(String(b.name || ""), "zh", { numeric: true }); });
+        var count = document.createElement("p");
+        count.className = "small";
+        count.textContent = q ? "符合「" + raw + "」的 " + rows.length + " 个（共 " + total + " 个）" : "共 " + rows.length + " 个音频";
+        box.appendChild(count);
         rows.forEach(function (rec) {
           var row = document.createElement("div");
           row.className = "lib-row";
@@ -734,6 +785,13 @@
           row.appendChild(bDel);
           box.appendChild(row);
         });
+      }).catch(function (e) {
+        var box = $("#lib-list");
+        box.textContent = "";
+        var warn = document.createElement("p");
+        warn.className = "small";
+        warn.textContent = "读取本机音频库失败：" + (e && e.message ? e.message : e);
+        box.appendChild(warn);
       });
     }
     hooks.libRender = libRender;
@@ -741,7 +799,7 @@
 
     function libLoad(id, target) {
       libGet(id).then(function (rec) {
-        if (!rec) { alert("记录不存在，请刷新列表。"); return; }
+        if (!rec || !rec.blob) { alert("记录不存在，请刷新列表。"); return; }
         var file = new File([rec.blob], rec.name, { type: rec.type });
         if (target === "dict" && hooks.dictLoad) {
           hooks.dictLoad(file);
@@ -754,5 +812,6 @@
       });
     }
     $("#lib-refresh").addEventListener("click", libRender);
+    if (libFilter) libFilter.addEventListener("input", libRender);
   }
 })();
