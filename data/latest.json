@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:25:57.314628+00:00",
+  "updated": "2026-12-28T07:19:00.254875+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Trump won't sign, or veto, China AI chip bill",
+          "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
+          "date": "Mon, 28 Dec 2026 05:27:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3"
+        },
+        {
+          "title": "The Global Story: The politics of time",
+          "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
+          "date": "Sun, 27 Dec 2026 20:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3"
+        },
         {
           "title": "Cuban president vows not to surrender to US aggression",
           "link": "http://www.bbc.co.uk/programmes/p0pw8f8y",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
           "date": "Thu, 24 Dec 2026 05:43:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3"
-        },
-        {
-          "title": "Hezbollah attempts to shut down Lebanon's capital",
-          "link": "http://www.bbc.co.uk/programmes/p0pvtzzg",
-          "date": "Wed, 23 Dec 2026 15:03:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3"
-        },
-        {
-          "title": "Clint Eastwood dies aged 96",
-          "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
-          "date": "Wed, 23 Dec 2026 06:07:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3"
         }
       ]
     },
@@ -173,6 +173,24 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
+          "title": "自由何以生成社会，社会何以创造制度——近代中国社会实验与中道自由主义的历史基础",
+          "link": "https://www.ftchinese.com/story/207af15f-15e6-4600-bf82-a5a605ea40bd",
+          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "芯片与稀土：中美经济博弈中的制裁与反制裁",
+          "link": "https://www.ftchinese.com/story/73e3024c-fc33-493c-ba5d-4a760bd971ad",
+          "date": "Sat, 26 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "中国和尼泊尔应加快灾害预警和应急合作",
+          "link": "https://www.ftchinese.com/story/abe4c796-2811-4eb5-a083-2b4e6b55860e",
+          "date": "Sat, 26 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
           "title": "上海出租车新政：行政垄断旧管制体系的复归",
           "link": "https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e",
           "date": "Thu, 24 Dec 2026 16:00:00 GMT",
@@ -199,24 +217,6 @@
         {
           "title": "《季候风》与港乐都市叙事",
           "link": "https://www.ftchinese.com/story/4b764d87-d6d3-4bba-a6a8-834c6337d093",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "中国经济未来的需求结构",
-          "link": "https://www.ftchinese.com/story/7f5f2e32-633a-450b-b83a-8210bb6202e7",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "黄仁勋辞职又复职：一场关键人风险的全球巨头定价实验",
-          "link": "https://www.ftchinese.com/story/9cc0fb5e-5209-4e55-aead-3b2b4e1a08d5",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "艾迪·马丁内斯：他画出了怎样的“纯过日子”？",
-          "link": "https://www.ftchinese.com/story/907da7ae-617b-45fc-ad68-8e533c670849",
           "date": "Thu, 24 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
