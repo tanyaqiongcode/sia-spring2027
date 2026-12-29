@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:19:00.254875+00:00",
+  "updated": "2026-12-29T07:37:37.630910+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "What's next after US strikes on Cuba?",
+          "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
+          "date": "Tue, 29 Dec 2026 05:53:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3"
+        },
+        {
+          "title": "US attack on Cuba",
+          "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
+          "date": "Mon, 28 Dec 2026 13:26:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3"
+        },
         {
           "title": "Trump won't sign, or veto, China AI chip bill",
           "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pw246q",
           "date": "Fri, 25 Dec 2026 05:42:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3"
-        },
-        {
-          "title": "Ukraine and Russia accuse each other of ceasefire violations",
-          "link": "http://www.bbc.co.uk/programmes/p0pw06ky",
-          "date": "Thu, 24 Dec 2026 15:40:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw05dk.mp3"
-        },
-        {
-          "title": "Ukraine-Russia Christmas ceasefire begins",
-          "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
-          "date": "Thu, 24 Dec 2026 05:43:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3"
         }
       ]
     },
@@ -173,51 +173,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "自由何以生成社会，社会何以创造制度——近代中国社会实验与中道自由主义的历史基础",
-          "link": "https://www.ftchinese.com/story/207af15f-15e6-4600-bf82-a5a605ea40bd",
+          "title": "切掉书脊，拆下封面——人工智能的繁荣不应透支未来的知识生产",
+          "link": "https://www.ftchinese.com/story/2d4facae-c749-47d5-851b-fd8a06d66ff2",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "古巴危机与西半球秩序之争",
+          "link": "https://www.ftchinese.com/story/2654c74d-78ed-44da-bf17-ceebd0578c67",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "从巨型展厅到一间会议室：追觅无边界扩张的账单",
+          "link": "https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "华为新员工自杀，我们应该看见悲剧里的所有链条",
+          "link": "https://www.ftchinese.com/story/8adc3afc-af97-481a-9c50-ca1c8a52812f",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "今年中企赴美IPO仅三宗  创14年来最低水平",
+          "link": "https://www.ftchinese.com/story/e330572b-d5e5-4686-af87-5cdbefe40104",
           "date": "Sun, 27 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "芯片与稀土：中美经济博弈中的制裁与反制裁",
-          "link": "https://www.ftchinese.com/story/73e3024c-fc33-493c-ba5d-4a760bd971ad",
-          "date": "Sat, 26 Dec 2026 16:00:00 GMT",
+          "title": "2026年国际时政大事盘点",
+          "link": "https://www.ftchinese.com/story/4f4ddaee-13a8-4886-a34b-039033b356cf",
+          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "中国和尼泊尔应加快灾害预警和应急合作",
-          "link": "https://www.ftchinese.com/story/abe4c796-2811-4eb5-a083-2b4e6b55860e",
-          "date": "Sat, 26 Dec 2026 16:00:00 GMT",
+          "title": "一周世界舆论聚焦：美国对华芯片出口和中国民企新空间",
+          "link": "https://www.ftchinese.com/story/5dc99372-4451-4063-b6d1-bdf6218cfd75",
+          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "上海出租车新政：行政垄断旧管制体系的复归",
-          "link": "https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "纽约的环保雄心与普通业主的生存账单",
-          "link": "https://www.ftchinese.com/story/bbd9e40c-5ab2-424b-bb40-19b3442d5061",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2026年中国时政大事盘点",
-          "link": "https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "西普尼或比黄金更值钱　投资者却不买账",
-          "link": "https://www.ftchinese.com/story/243f8e5a-0ad0-460c-bb28-390eb4d2e618",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "《季候风》与港乐都市叙事",
-          "link": "https://www.ftchinese.com/story/4b764d87-d6d3-4bba-a6a8-834c6337d093",
-          "date": "Thu, 24 Dec 2026 16:00:00 GMT",
+          "title": "自由何以生成社会，社会何以创造制度——近代中国社会实验与中道自由主义的历史基础",
+          "link": "https://www.ftchinese.com/story/207af15f-15e6-4600-bf82-a5a605ea40bd",
+          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
