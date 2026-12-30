@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:37:37.630910+00:00",
+  "updated": "2026-12-30T07:09:49.786385+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "US isolated at emergency UN meeting on Cuba",
+          "link": "http://www.bbc.co.uk/programmes/p0pwlkyn",
+          "date": "Wed, 30 Dec 2026 05:15:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwlksh.mp3"
+        },
+        {
+          "title": "International pressure on US rises after Cuba attack",
+          "link": "http://www.bbc.co.uk/programmes/p0pwjz40",
+          "date": "Tue, 29 Dec 2026 15:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwjyk0.mp3"
+        },
         {
           "title": "What's next after US strikes on Cuba?",
           "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
           "date": "Sat, 26 Dec 2026 04:27:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3"
-        },
-        {
-          "title": "The Happy Pod: The best stories of 2026",
-          "link": "http://www.bbc.co.uk/programmes/p0pvm25h",
-          "date": "Fri, 25 Dec 2026 18:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvlz7b.mp3"
-        },
-        {
-          "title": "Netherlands bans Meta smart glasses",
-          "link": "http://www.bbc.co.uk/programmes/p0pw246q",
-          "date": "Fri, 25 Dec 2026 05:42:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3"
         }
       ]
     },
@@ -118,6 +118,12 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "Founders: How I learnt about money",
+          "link": "http://www.bbc.co.uk/programmes/w3ct98t3",
+          "date": "Tue, 29 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwkgqy.mp3"
+        },
+        {
           "title": "2026’s Power Players - Space X lists, Netflix & Paramount and India's Cockroach revolt",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmg",
           "date": "Wed, 23 Dec 2026 21:30:00 +0000",
@@ -142,7 +148,7 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1r78.mp3"
         },
         {
-          "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
+          "title": "Taking Stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gbd",
           "date": "Thu, 17 Dec 2026 21:35:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptw8vy.mp3"
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct98t1",
           "date": "Tue, 15 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptf41x.mp3"
-        },
-        {
-          "title": "Follow the Money: The gift cards we do not spend",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gry",
-          "date": "Mon, 14 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt619d.mp3"
         }
       ]
     },
@@ -172,6 +172,36 @@
       "name": "FT中文网 · 双语阅读",
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
+        {
+          "title": "地方选举后台湾政治三大焦点",
+          "link": "https://www.ftchinese.com/story/ab322b4e-2de1-49b8-aae8-1caf62a0b498",
+          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "印日数字技术伙伴关系深化将推动东亚数字秩序重塑",
+          "link": "https://www.ftchinese.com/story/5e00e458-58d7-4d24-adf8-da0afa64e799",
+          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "加密货币：共识的确立与信任的瓦解",
+          "link": "https://www.ftchinese.com/story/22da297b-8f2f-42b3-9671-9901f76070b7",
+          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "昔日梦想太空超越马斯克 今日追觅造吸尘器也缺钱",
+          "link": "https://www.ftchinese.com/story/44cc0a92-50c2-4de8-8a47-39ec696549c9",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
+        {
+          "title": "2027年德国经济展望",
+          "link": "https://www.ftchinese.com/story/904c201f-f09c-4971-adb3-a7d1793d3c30",
+          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "audio": ""
+        },
         {
           "title": "切掉书脊，拆下封面——人工智能的繁荣不应透支未来的知识生产",
           "link": "https://www.ftchinese.com/story/2d4facae-c749-47d5-851b-fd8a06d66ff2",
@@ -188,36 +218,6 @@
           "title": "从巨型展厅到一间会议室：追觅无边界扩张的账单",
           "link": "https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209",
           "date": "Mon, 28 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "华为新员工自杀，我们应该看见悲剧里的所有链条",
-          "link": "https://www.ftchinese.com/story/8adc3afc-af97-481a-9c50-ca1c8a52812f",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "今年中企赴美IPO仅三宗  创14年来最低水平",
-          "link": "https://www.ftchinese.com/story/e330572b-d5e5-4686-af87-5cdbefe40104",
-          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "2026年国际时政大事盘点",
-          "link": "https://www.ftchinese.com/story/4f4ddaee-13a8-4886-a34b-039033b356cf",
-          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "一周世界舆论聚焦：美国对华芯片出口和中国民企新空间",
-          "link": "https://www.ftchinese.com/story/5dc99372-4451-4063-b6d1-bdf6218cfd75",
-          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
-          "audio": ""
-        },
-        {
-          "title": "自由何以生成社会，社会何以创造制度——近代中国社会实验与中道自由主义的历史基础",
-          "link": "https://www.ftchinese.com/story/207af15f-15e6-4600-bf82-a5a605ea40bd",
-          "date": "Sun, 27 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
