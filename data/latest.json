@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:09:49.786385+00:00",
+  "updated": "2026-12-31T07:12:51.675811+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Second Ukraine Russia ceasefire underway",
+          "link": "http://www.bbc.co.uk/programmes/p0pwqx28",
+          "date": "Thu, 31 Dec 2026 05:22:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwqwz1.mp3"
+        },
+        {
+          "title": "Russia bombards Ukraine before New Year ceasefire",
+          "link": "http://www.bbc.co.uk/programmes/p0pwp4hx",
+          "date": "Wed, 30 Dec 2026 15:35:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwp438.mp3"
+        },
         {
           "title": "US isolated at emergency UN meeting on Cuba",
           "link": "http://www.bbc.co.uk/programmes/p0pwlkyn",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
           "date": "Sun, 27 Dec 2026 20:00:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3"
-        },
-        {
-          "title": "Cuban president vows not to surrender to US aggression",
-          "link": "http://www.bbc.co.uk/programmes/p0pw8f8y",
-          "date": "Sun, 27 Dec 2026 04:56:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw8f4p.mp3"
-        },
-        {
-          "title": "Explosions in Kyiv as ceasefire ends",
-          "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
-          "date": "Sat, 26 Dec 2026 04:27:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3"
         }
       ]
     },
@@ -118,10 +118,34 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "Can Cuba’s economy be saved?",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gmh",
+          "date": "Wed, 30 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwqpdt.mp3"
+        },
+        {
           "title": "Founders: How I learnt about money",
           "link": "http://www.bbc.co.uk/programmes/w3ct98t3",
           "date": "Tue, 29 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwkgqy.mp3"
+        },
+        {
+          "title": "Sierra Leone: Tracking a drug kingpin",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gs0",
+          "date": "Mon, 28 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwnb3f.mp3"
+        },
+        {
+          "title": "Sierra Leone: The cocaine trail",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8ggz",
+          "date": "Sun, 27 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwnbmp.mp3"
+        },
+        {
+          "title": "Power Players: Licence to Bill - James Bond, Robert Pattinson & Amazon Money",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gbf",
+          "date": "Thu, 24 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwn9hs.mp3"
         },
         {
           "title": "2026’s Power Players - Space X lists, Netflix & Paramount and India's Cockroach revolt",
@@ -140,30 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct8grz",
           "date": "Mon, 21 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvgn05.mp3"
-        },
-        {
-          "title": "Turkey's investment scandal: Where's the money?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8ggy",
-          "date": "Sun, 20 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1r78.mp3"
-        },
-        {
-          "title": "Taking Stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gbd",
-          "date": "Thu, 17 Dec 2026 21:35:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptw8vy.mp3"
-        },
-        {
-          "title": "Power Players: From Beijing to the NBA: Can Steph Curry Take China’s Li-Ning Global?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8gmf",
-          "date": "Wed, 16 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptntv1.mp3"
-        },
-        {
-          "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
-          "link": "http://www.bbc.co.uk/programmes/w3ct98t1",
-          "date": "Tue, 15 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptf41x.mp3"
         }
       ]
     },
@@ -173,51 +173,51 @@
       "url": "https://www.ftchinese.com/rss/feed",
       "items": [
         {
-          "title": "地方选举后台湾政治三大焦点",
-          "link": "https://www.ftchinese.com/story/ab322b4e-2de1-49b8-aae8-1caf62a0b498",
-          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "title": "信达拟斥15亿买浦合 押注下一批小分子新药",
+          "link": "https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "印日数字技术伙伴关系深化将推动东亚数字秩序重塑",
-          "link": "https://www.ftchinese.com/story/5e00e458-58d7-4d24-adf8-da0afa64e799",
-          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "title": "英国：盘点2026，展望2027",
+          "link": "https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "加密货币：共识的确立与信任的瓦解",
-          "link": "https://www.ftchinese.com/story/22da297b-8f2f-42b3-9671-9901f76070b7",
-          "date": "Tue, 29 Dec 2026 16:00:00 GMT",
+          "title": "一位经济学家的年终总结：当冷战是这个时代的“原生家庭”",
+          "link": "https://www.ftchinese.com/story/1a4754fd-e085-48c4-bd4c-29194655f3d0",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "昔日梦想太空超越马斯克 今日追觅造吸尘器也缺钱",
-          "link": "https://www.ftchinese.com/story/44cc0a92-50c2-4de8-8a47-39ec696549c9",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "title": "每周时事分析：特朗普用台湾问题上的让步换取对古巴动武？",
+          "link": "https://www.ftchinese.com/story/27cb88da-1a45-4d52-9699-580ce01fdac1",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "2027年德国经济展望",
-          "link": "https://www.ftchinese.com/story/904c201f-f09c-4971-adb3-a7d1793d3c30",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "title": "微医再闯港股，医保生意试水广州",
+          "link": "https://www.ftchinese.com/story/3ba31ee1-38c4-44c7-bbc2-db7fba88e19a",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "切掉书脊，拆下封面——人工智能的繁荣不应透支未来的知识生产",
-          "link": "https://www.ftchinese.com/story/2d4facae-c749-47d5-851b-fd8a06d66ff2",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "title": "我们为什么逃不出优绩主义？",
+          "link": "https://www.ftchinese.com/story/110880e9-65a6-4462-9194-deae2250d000",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "古巴危机与西半球秩序之争",
-          "link": "https://www.ftchinese.com/story/2654c74d-78ed-44da-bf17-ceebd0578c67",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "title": "上海打车变贵之后，我们该讨论什么？",
+          "link": "https://www.ftchinese.com/story/4f85f455-d0f2-4ae8-a51b-9c9c9efe2cdc",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         },
         {
-          "title": "从巨型展厅到一间会议室：追觅无边界扩张的账单",
-          "link": "https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209",
-          "date": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "title": "谋划2027：企业的核心竞争力，还能用来做什么？",
+          "link": "https://www.ftchinese.com/story/70bcbfe4-593f-4a35-b8ed-2403a7c25d59",
+          "date": "Wed, 30 Dec 2026 16:00:00 GMT",
           "audio": ""
         }
       ]
