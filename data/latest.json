@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:12:51.675811+00:00",
+  "updated": "2027-01-01T07:33:00.609522+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "Putin and Zelensky thank troops as brief ceasefire holds",
+          "link": "http://www.bbc.co.uk/programmes/p0pwwpjg",
+          "date": "Fri, 01 Jan 2027 05:44:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwwpdl.mp3"
+        },
+        {
+          "title": "Dozens killed in Kashmir avalanche",
+          "link": "http://www.bbc.co.uk/programmes/p0pwtl0w",
+          "date": "Thu, 31 Dec 2026 15:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3"
+        },
         {
           "title": "Second Ukraine Russia ceasefire underway",
           "link": "http://www.bbc.co.uk/programmes/p0pwqx28",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
           "date": "Mon, 28 Dec 2026 13:26:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3"
-        },
-        {
-          "title": "Trump won't sign, or veto, China AI chip bill",
-          "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
-          "date": "Mon, 28 Dec 2026 05:27:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3"
-        },
-        {
-          "title": "The Global Story: The politics of time",
-          "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
-          "date": "Sun, 27 Dec 2026 20:00:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3"
         }
       ]
     },
@@ -118,6 +118,12 @@
       "url": "https://podcasts.files.bbci.co.uk/p002vsxs.rss",
       "items": [
         {
+          "title": "Taking Stock: 2027 - Trump and Xi, will AI prove its worth and Uncrustables",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8gbg",
+          "date": "Thu, 31 Dec 2026 21:30:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvf4dd.mp3"
+        },
+        {
           "title": "Can Cuba’s economy be saved?",
           "link": "http://www.bbc.co.uk/programmes/w3ct8gmh",
           "date": "Wed, 30 Dec 2026 21:30:00 +0000",
@@ -158,12 +164,6 @@
           "link": "http://www.bbc.co.uk/programmes/w3ct98t2",
           "date": "Tue, 22 Dec 2026 21:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvp2jx.mp3"
-        },
-        {
-          "title": "Follow the Money: Perfume - what are you really paying for?",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8grz",
-          "date": "Mon, 21 Dec 2026 21:30:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvgn05.mp3"
         }
       ]
     },
