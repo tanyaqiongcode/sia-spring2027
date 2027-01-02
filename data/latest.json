@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:33:00.609522+00:00",
+  "updated": "2027-01-02T06:59:43.759032+00:00",
   "partial": false,
   "feeds": [
     {
@@ -7,6 +7,18 @@
       "name": "BBC Global News Podcast",
       "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "items": [
+        {
+          "title": "US and Israel launch new strikes on Iran",
+          "link": "http://www.bbc.co.uk/programmes/p0px0bf2",
+          "date": "Sat, 02 Jan 2027 05:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0px0b6y.mp3"
+        },
+        {
+          "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+          "link": "http://www.bbc.co.uk/programmes/p0pwysxp",
+          "date": "Fri, 01 Jan 2027 15:14:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwys3q.mp3"
+        },
         {
           "title": "Putin and Zelensky thank troops as brief ceasefire holds",
           "link": "http://www.bbc.co.uk/programmes/p0pwwpjg",
@@ -42,18 +54,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pwjz40",
           "date": "Tue, 29 Dec 2026 15:30:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwjyk0.mp3"
-        },
-        {
-          "title": "What's next after US strikes on Cuba?",
-          "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
-          "date": "Tue, 29 Dec 2026 05:53:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3"
-        },
-        {
-          "title": "US attack on Cuba",
-          "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
-          "date": "Mon, 28 Dec 2026 13:26:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3"
         }
       ]
     },
